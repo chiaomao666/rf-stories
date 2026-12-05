@@ -19,7 +19,8 @@ import websockets
 LOGIN_URL = "https://api.komisureiya.com/api/users/log_in"
 SOCKET_URL = "wss://api.komisureiya.com/socket/websocket"
 APP_KEY = "t9cTpsbSCYcJgsrrC"
-APP_VERSION = "3.00"
+APP_VERSION = "3.2"
+APP_VERSION_FULL = "3.2.0"
 LOCALE = "zh_TW"
 
 USER_AGENT = (
@@ -88,7 +89,7 @@ class RFClient:
         token = await self._login()
         url = (
             f"{SOCKET_URL}?userToken={urllib.parse.quote(token)}"
-            f"&locale={LOCALE}&vsn=2.0.0"
+            f"&locale={LOCALE}&app_version_full={APP_VERSION_FULL}&vsn=2.0.0"
         )
         self._socket = await websockets.connect(
             url,
@@ -129,6 +130,7 @@ class RFClient:
             "locale": LOCALE,
             "key": APP_KEY,
             "app_version": APP_VERSION,
+            "app_version_full": APP_VERSION_FULL,
         }
         headers = {
             "Content-Type": "application/x-www-form-urlencoded",
