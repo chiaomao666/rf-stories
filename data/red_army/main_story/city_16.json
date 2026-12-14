@@ -1,12 +1,13 @@
 {
   "city_id": 16,
   "city_name": "花蓮",
+  "title": "臺灣人",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 16
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 150,
     "before_attack": 138,
@@ -14,18 +15,18 @@
     "with_dialogue": 137
   },
   "preloads": [
-    "/images/slide/background/T0046a.png",
+    "/images/slide/background/T0046b.png",
     "/images/slide/actor/TWXB01.png",
     "/images/slide/actor/TWXB05.png",
     "/images/slide/actor/TWXB04.png",
     "/images/slide/background/BG0100.png",
-    "/images/slide/background/T0015a.png",
-    "/images/slide/background/T0029a.png",
-    "/images/slide/background/T0069a.png"
+    "/images/slide/background/T0015c.png",
+    "/images/slide/background/T0029b.png",
+    "/images/slide/background/T0069b.png"
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -72,7 +73,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -119,7 +120,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "抱歉啊，我家很簡陋，委屈你了。",
       "dialogue_color": false,
@@ -166,7 +167,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "沒事，我倒是挺懷念這種簡樸的鄉下生活。",
       "dialogue_color": false,
@@ -213,7 +214,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "你手藝是真的挺好。",
       "dialogue_color": false,
@@ -260,7 +261,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我有中餐乙級證照喔。",
       "dialogue_color": false,
@@ -307,7 +308,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "再加上⋯⋯畢竟我都自己一個人住嘛。",
       "dialogue_color": false,
@@ -354,7 +355,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "常常外食很花錢，所以盡量三餐都自己來。",
       "dialogue_color": false,
@@ -401,7 +402,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -448,7 +449,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "（⋯⋯這小子，父親走得早。所以少鋒同志對他也挺掛心。）",
       "dialogue_color": false,
@@ -495,7 +496,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "（但是⋯⋯他母親呢？）",
       "dialogue_color": false,
@@ -542,7 +543,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -589,7 +590,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "關於我爸媽的事，我阿叔應該沒跟你講太多吧？",
       "dialogue_color": false,
@@ -636,7 +637,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯你要是不願意說，沒關係的。",
       "dialogue_color": false,
@@ -683,7 +684,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "又沒什麼。",
       "dialogue_color": false,
@@ -730,7 +731,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我國小的時候，我爸被好朋友倒會，錢都被騙光了。",
       "dialogue_color": false,
@@ -777,7 +778,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我爸氣一個猛爆性肝炎發作，沒多久後就過世了。",
       "dialogue_color": false,
@@ -824,7 +825,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "事情還沒完。我爸是長子，我是家族裡的長孫。",
       "dialogue_color": false,
@@ -871,7 +872,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "按照我們閩南人的習慣，「大孫」可以額外分到一份家產。",
       "dialogue_color": false,
@@ -918,7 +919,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "所以我爸的兄弟姊妹都很討厭我，還會當著我媽的面打我。",
       "dialogue_color": false,
@@ -965,7 +966,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我爸過世以後，他們對我和我媽的態度就更惡劣了。",
       "dialogue_color": false,
@@ -1012,7 +1013,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "少鋒阿叔是唯一的例外吧。我爸生前很照顧他，所以只有他會保護我。",
       "dialogue_color": false,
@@ -1059,7 +1060,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "但少鋒阿叔畢竟不常回家。我媽最後受不了，就把我帶回她花蓮娘家。",
       "dialogue_color": false,
@@ -1106,7 +1107,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "從某天開始，我覺得自己其實根本就是我媽人生中的累贅。",
       "dialogue_color": false,
@@ -1153,7 +1154,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "所以上了高職以後，我就假裝跟她吵架，說我要搬出來自己住。",
       "dialogue_color": false,
@@ -1200,7 +1201,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "這樣她才能開始自己的人生。",
       "dialogue_color": false,
@@ -1247,7 +1248,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -1294,7 +1295,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "啊，太沉重了對吧？但這也沒什麼啦。",
       "dialogue_color": false,
@@ -1341,7 +1342,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "弱小的人，本來就是會被欺負的。",
       "dialogue_color": false,
@@ -1388,7 +1389,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "像臺灣這樣，全世界都當我們是空氣，大家都可以欺負我們。",
       "dialogue_color": false,
@@ -1435,7 +1436,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "很現實吧？這就是現實啊。",
       "dialogue_color": false,
@@ -1482,7 +1483,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "所以我才想說：如果有一天，臺灣和共和國在互相尊重的前提下合併了⋯⋯",
       "dialogue_color": false,
@@ -1529,7 +1530,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我們就不再是小國的國民。我們國家變大，外人就不會看我們沒有。",
       "dialogue_color": false,
@@ -1576,7 +1577,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "但是⋯⋯我跟身邊其他同年紀的人講這些，他們都沒辦法理解。",
       "dialogue_color": false,
@@ -1623,7 +1624,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "只會跳針說我「叛國」、講我「出賣臺灣」，是垃圾背骨仔。",
       "dialogue_color": false,
@@ -1670,7 +1671,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "所以後來我都上共和國的論壇。認識了很多對岸的網友，眼界也開闊了。",
       "dialogue_color": false,
@@ -1717,7 +1718,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "共和國的年輕人和臺灣不一樣。他們看得更遠、企圖心更大，也更現實。",
       "dialogue_color": false,
@@ -1764,7 +1765,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "不像我們臺灣這邊的年輕人，只在乎自己生活中的小確幸。",
       "dialogue_color": false,
@@ -1811,7 +1812,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯辛苦你了。先知先覺的人，總是孤獨的。",
       "dialogue_color": false,
@@ -1858,7 +1859,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我現在只希望我媽能過得輕鬆一點。",
       "dialogue_color": false,
@@ -1905,7 +1906,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "我想幫家裡賺多一點錢⋯⋯我還要變成有頭有臉的人。",
       "dialogue_color": false,
@@ -1952,7 +1953,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "總有一天，我要讓那些欺負過我們的人知道自己錯了，當初不應該欺負人。",
       "dialogue_color": false,
@@ -1999,7 +2000,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "你行的，你有大好的前途，外面的世界還在等著你。",
       "dialogue_color": false,
@@ -2046,7 +2047,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "謝啦⋯⋯",
       "dialogue_color": false,
@@ -2093,7 +2094,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "樹維忽然低下頭，看了一眼加密通通信器。",
       "dialogue_color": true,
@@ -2140,7 +2141,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯啊，上甘嶺找我們耶？",
       "dialogue_color": false,
@@ -2187,7 +2188,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": "⋯⋯叫我們看完新聞以後，再聯絡他？",
       "dialogue_color": false,
@@ -2234,7 +2235,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0046a.png",
+      "background": "/images/slide/background/T0046b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -2328,7 +2329,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -2375,7 +2376,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "事情都知道了吧？",
       "dialogue_color": false,
@@ -2422,7 +2423,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯想不到，蘇澳軍港外的抗爭才第一天就散了。",
       "dialogue_color": false,
@@ -2469,7 +2470,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "<b9>是小潘的女兒搞的鬼。</b9>",
       "dialogue_color": false,
@@ -2516,7 +2517,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯粉圓？",
       "dialogue_color": false,
@@ -2563,7 +2564,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯她做了什麼？",
       "dialogue_color": false,
@@ -2610,7 +2611,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "她不知道上哪請出了神明鑾轎，還硬要讓遶境隊伍經過蘇澳基地門口。",
       "dialogue_color": false,
@@ -2657,7 +2658,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "接著還教唆一幫流氓無賴，打著宗教的名義攻擊手無寸鐵的遊行民眾。",
       "dialogue_color": false,
@@ -2704,7 +2705,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯太惡劣了吧。",
       "dialogue_color": false,
@@ -2751,7 +2752,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯對不起，粉圓手機裡的監聽軟件被卸載了，我沒能及時發現他們的陰謀。",
       "dialogue_color": false,
@@ -2798,7 +2799,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "沒事，這也是寶貴的一課：臺灣的宗教迷信力量，我們終究不能輕忽。",
       "dialogue_color": false,
@@ -2845,7 +2846,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "要加緊腳步，對臺灣的宗教力量展現懷柔，將他們爭取過來。",
       "dialogue_color": false,
@@ -2892,7 +2893,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -2939,7 +2940,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但你們也不必沮喪。",
       "dialogue_color": false,
@@ -2986,7 +2987,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "雖然咱們這次戰術上栽了個跟頭，但總的來說，戰略上還是勝利的。",
       "dialogue_color": false,
@@ -3033,7 +3034,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這話怎麼說？",
       "dialogue_color": false,
@@ -3080,7 +3081,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "你帶人對蘇澳各個派出所展開的突襲，帶給臺灣當局很大的震撼。",
       "dialogue_color": false,
@@ -3127,7 +3128,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "他們動員全縣的警力、調動了所有監視器。",
       "dialogue_color": false,
@@ -3174,7 +3175,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "把整個宜蘭掀了個底朝天，卻還是找不出你們的下落。",
       "dialogue_color": false,
@@ -3221,7 +3222,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "那豈不是當然的？他們面對的是共和國最優秀的特工，不是什麼臺灣本地的宵小之徒。",
       "dialogue_color": false,
@@ -3268,7 +3269,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "想必臺灣當局也心裡有數：突擊派出所這事，就是我們在問候他們。",
       "dialogue_color": false,
@@ -3315,7 +3316,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "<b9>所以臺灣方面的主和派官員，已經派人主動聯繫我們了。</b9>",
       "dialogue_color": false,
@@ -3362,7 +3363,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "哇⋯⋯",
       "dialogue_color": false,
@@ -3409,7 +3410,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這次讓他們看清現實，看清彼此力量差距，後續的事情更容易回歸正軌。",
       "dialogue_color": false,
@@ -3456,7 +3457,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這都是你們的功勞，你們應該以自己為榮。",
       "dialogue_color": false,
@@ -3503,7 +3504,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "倒是我得深刻自我檢討。我低估了粉圓這丫頭，想不到她壞心思真不少。",
       "dialogue_color": false,
@@ -3550,7 +3551,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "而她這次能調集那麼多人力，估計背後還是小潘在暗中支持。",
       "dialogue_color": false,
@@ -3597,7 +3598,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "我們早該將她拿下，而不是放任她繼續為所欲為。",
       "dialogue_color": false,
@@ -3644,7 +3645,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3691,7 +3692,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "粉圓已經到花蓮了。",
       "dialogue_color": false,
@@ -3738,7 +3739,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但我不會為難你，主角。",
       "dialogue_color": false,
@@ -3785,7 +3786,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "我知道粉圓當你是親哥哥，要你去辦這事也太不近人情。",
       "dialogue_color": false,
@@ -3832,7 +3833,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "而且你還得面對「百岳」，你不能暴露。",
       "dialogue_color": false,
@@ -3879,7 +3880,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3926,7 +3927,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯樹維啊。",
       "dialogue_color": false,
@@ -3973,7 +3974,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "<b9>小潘的女兒，就交給你了。</b9>",
       "dialogue_color": false,
@@ -4020,7 +4021,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "！⋯⋯",
       "dialogue_color": false,
@@ -4067,7 +4068,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯什麼？我嗎？",
       "dialogue_color": false,
@@ -4114,7 +4115,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "你是花蓮本地人，辦事也麻利。",
       "dialogue_color": false,
@@ -4161,7 +4162,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "雖然臺灣人普遍不靠譜，我們看多了，也怕了。",
       "dialogue_color": false,
@@ -4208,7 +4209,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但你和他們不同吧？",
       "dialogue_color": false,
@@ -4255,7 +4256,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -4302,7 +4303,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯知道了，我會努力。",
       "dialogue_color": false,
@@ -4349,7 +4350,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這次目的是把粉圓平安帶回來，我們才有籌碼和小潘坐下來談談。",
       "dialogue_color": false,
@@ -4396,7 +4397,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "不過，樹維，你記住我這句話。",
       "dialogue_color": false,
@@ -4443,7 +4444,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "都是臺灣同胞，或許你會心軟。",
       "dialogue_color": false,
@@ -4490,7 +4491,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "<b9>但是對於漢奸，絕不能心軟。</b9>",
       "dialogue_color": false,
@@ -4537,7 +4538,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "對漢奸心軟，就是對我們人民殘忍。",
       "dialogue_color": false,
@@ -4584,7 +4585,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "不要被小姑娘的花言巧語給矇騙了。",
       "dialogue_color": false,
@@ -4631,7 +4632,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯放心，我已經下定決心了。",
       "dialogue_color": false,
@@ -4678,7 +4679,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "是非對錯，我分得很清楚。",
       "dialogue_color": false,
@@ -4725,7 +4726,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "那⋯⋯我要來去做準備了。",
       "dialogue_color": false,
@@ -4772,7 +4773,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "上甘嶺老同志，請早點休息。",
       "dialogue_color": false,
@@ -4913,7 +4914,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -4960,7 +4961,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "羅布泊小隊，收到回答。",
       "dialogue_color": false,
@@ -5007,7 +5008,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5054,7 +5055,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯再重複一次，羅布泊⋯⋯",
       "dialogue_color": false,
@@ -5101,7 +5102,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "收到了啦，羅布泊收到。",
       "dialogue_color": false,
@@ -5148,7 +5149,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "樹維，那個叫瓦旦的高山族人，騎摩托車載著粉圓朝臺東方向過去了。",
       "dialogue_color": false,
@@ -5195,7 +5196,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "目的地估計是「百岳」位在臺東池上的花東分社。",
       "dialogue_color": false,
@@ -5242,7 +5243,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "他們半小時後就到，讓你的人趕緊做好準備。",
       "dialogue_color": false,
@@ -5289,7 +5290,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "羅布泊小隊收到。",
       "dialogue_color": false,
@@ -5336,7 +5337,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "阿叔，等一下就不要再用無線電呼叫我了，這樣對你而言比較安全。",
       "dialogue_color": false,
@@ -5383,7 +5384,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "我們保持通訊靜默吧。",
       "dialogue_color": false,
@@ -5430,7 +5431,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "我說，別老是在無線電裡叫我阿叔⋯⋯好吧，我知道了。",
       "dialogue_color": false,
@@ -5477,7 +5478,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "如果6個小時後，我還沒有聯絡你，你就趕快離開。",
       "dialogue_color": false,
@@ -5524,7 +5525,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5571,7 +5572,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "<b9>我信任你。</b9>",
       "dialogue_color": false,
@@ -5618,7 +5619,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "<b9>所以，你也信任我，好嗎？</b9>",
       "dialogue_color": false,
@@ -5665,7 +5666,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5712,7 +5713,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯行。",
       "dialogue_color": false,
@@ -5759,7 +5760,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "就這樣吧，其它的等見到面再說。",
       "dialogue_color": false,
@@ -5806,7 +5807,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "祝我好運囉！",
       "dialogue_color": false,
@@ -5853,7 +5854,7 @@
       "speaker": "樹維"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5900,7 +5901,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯好吧，我們就在這裡，盯住剩下的人。",
       "dialogue_color": false,
@@ -5947,7 +5948,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -6041,7 +6042,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6088,7 +6089,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "敵人有動靜了？",
       "dialogue_color": false,
@@ -6135,7 +6136,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "他們的車隊掉頭了，難道是要趕去和粉圓會合？",
       "dialogue_color": false,
@@ -6182,7 +6183,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "車上那人是⋯⋯范姜？！",
       "dialogue_color": false,
@@ -6229,7 +6230,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯不好，他們人太多，硬幹對咱們不利。",
       "dialogue_color": false,
@@ -6276,7 +6277,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6323,7 +6324,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "⋯⋯不管了。",
       "dialogue_color": false,
@@ -6370,7 +6371,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "要替樹維爭取時間，能堅持多久算多久。",
       "dialogue_color": false,
@@ -6417,7 +6418,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0029a.png",
+      "background": "/images/slide/background/T0029b.png",
       "before_attack": true,
       "dialogue": "擋住他們去路！全員出擊！",
       "dialogue_color": false,
@@ -6511,7 +6512,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -6558,7 +6559,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6605,7 +6606,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "⋯⋯都盡力了，給傷員包紮好，別讓傷口感染。",
       "dialogue_color": false,
@@ -6652,7 +6653,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "沒想到咱們撐了這麼長的時間。敵人也遭受重創，兩輛汽車給毀了。",
       "dialogue_color": false,
@@ -6699,7 +6700,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6746,7 +6747,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "但總覺得范姜那小子看我的眼神有些奇怪。",
       "dialogue_color": false,
@@ -6793,7 +6794,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "我包得那麼嚴實，他沒可能察覺我身分吧？",
       "dialogue_color": false,
@@ -6840,7 +6841,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "⋯⋯不管了。總之，這樣應該給樹維爭取到足夠時間了？",
       "dialogue_color": false,
@@ -6887,7 +6888,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6934,7 +6935,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "留在這瞎操心也沒用。",
       "dialogue_color": false,
@@ -6981,7 +6982,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0069a.png",
+      "background": "/images/slide/background/T0069b.png",
       "before_attack": false,
       "dialogue": "走吧，我們趕緊去卑南溪口的藏匿點。敵人很快就會來追我們。",
       "dialogue_color": false,
@@ -7074,8 +7075,5 @@
       "sound_effect": "/audio/sound_effect/SE22.mp3",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "臺灣人"
+  ]
 }

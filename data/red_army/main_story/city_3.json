@@ -1,12 +1,13 @@
 {
   "city_id": 3,
   "city_name": "基隆",
+  "title": "地下黨",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 2
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 133,
     "before_attack": 42,
@@ -14,7 +15,7 @@
     "with_dialogue": 110
   },
   "preloads": [
-    "/images/slide/background/T0012b.png",
+    "/images/slide/background/T0012c.png",
     "/images/slide/background/BG0100.png",
     "/images/slide/background/job_type001.png",
     "/images/slide/actor/CM0102.png",
@@ -29,8 +30,8 @@
     "/images/slide/background/pvp004.png",
     "/images/slide/background/pvp002.png",
     "/images/slide/background/pvp007.png",
-    "/images/slide/background/T0005a.png",
-    "/images/slide/background/T0003b.png",
+    "/images/slide/background/T0005b.png",
+    "/images/slide/background/T0003c.png",
     "/images/slide/actor/TWXA01.png",
     "/images/slide/actor/TWXA04.png",
     "/images/slide/actor/TWXA02.png",
@@ -42,7 +43,7 @@
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -89,7 +90,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "少鋒和我完成交接以後，就用我來時使用的假身分到福州去了。",
       "dialogue_color": false,
@@ -136,7 +137,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "用少鋒身分搭機到臺北的我，此後就是真正的、唯一的少鋒。",
       "dialogue_color": false,
@@ -183,7 +184,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "要說少鋒有什麼缺點，就是他人脈過於豐富，我得記住特別多人名⋯⋯",
       "dialogue_color": false,
@@ -230,7 +231,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -277,7 +278,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "這些年，在有心人士操弄下，少數窮兵黷武的臺灣人起了壞心思。",
       "dialogue_color": false,
@@ -324,7 +325,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "他們在各縣市組成民兵性質的暴力團體「民團」，破壞和平統一。",
       "dialogue_color": false,
@@ -371,7 +372,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "所謂「民團」大多是地方性的，其中卻有個全島性的民團，叫「百岳」來著。",
       "dialogue_color": false,
@@ -418,7 +419,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "「百岳」的金主叫潘俐月，是個靠著勾結美國、日本牟利的資產階級反動派。",
       "dialogue_color": false,
@@ -465,7 +466,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "說白了，就是個為了自己的財富與虛榮，背叛民族、割裂國土的漢奸。",
       "dialogue_color": false,
@@ -512,7 +513,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "這女人我行我素、陰晴不定。少鋒在她底下做事，估計受了不少委屈。",
       "dialogue_color": false,
@@ -559,7 +560,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "少鋒能力強、又是個明白人，卻委屈自己如此受罪⋯⋯他對自己可真狠。",
       "dialogue_color": false,
@@ -606,7 +607,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "雖說臺灣是寶島，這島上卻也養出不少無知、無能又愛裝逼的井底之蛙。",
       "dialogue_color": false,
@@ -653,7 +654,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "扮演少鋒最大的考驗，就是要拉低自己的智商，配合這些井蛙的水平。",
       "dialogue_color": false,
@@ -700,7 +701,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "那個姓潘的在基隆的醫院靜養。身為少鋒的我，每天都得去基隆供她差遣。",
       "dialogue_color": false,
@@ -747,7 +748,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": "⋯⋯也罷，搭車的空檔，熟悉一下系統。",
       "dialogue_color": false,
@@ -794,7 +795,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0012b.png",
+      "background": "/images/slide/background/T0012c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -2674,7 +2675,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -2721,7 +2722,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -2768,7 +2769,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": false,
       "dialogue": "是說，潘俐月這人早些時候出了點事故，受了挺嚴重的傷。",
       "dialogue_color": false,
@@ -2815,7 +2816,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": false,
       "dialogue": "躺在醫院裡啥也做不了，卻還死抓著「百岳」的權力不放。",
       "dialogue_color": false,
@@ -2862,7 +2863,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": false,
       "dialogue": "權力慾特別強⋯⋯算了，她開心就好。",
       "dialogue_color": false,
@@ -2956,7 +2957,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -3003,7 +3004,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -3050,7 +3051,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "啊，你回來啦？比預期的早喔。",
       "dialogue_color": false,
@@ -3097,7 +3098,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "事情辦得怎樣？",
       "dialogue_color": false,
@@ -3144,7 +3145,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "潘董，馬祖的分社我看過了，經營得不錯，沒問題。",
       "dialogue_color": false,
@@ -3191,7 +3192,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "好。馬祖好地方啊，我和我前夫就是在莒光認識的。",
       "dialogue_color": false,
@@ -3238,7 +3239,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "等潘董傷養好了，可以去馬祖散散心，也可以親自指導我們分社。",
       "dialogue_color": false,
@@ -3285,7 +3286,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "呵⋯⋯是啊，等我身體好了⋯⋯",
       "dialogue_color": false,
@@ -3332,7 +3333,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3379,7 +3380,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "今天的行程有哪些？",
       "dialogue_color": false,
@@ -3426,7 +3427,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "！⋯⋯抱歉，我找一下記事本⋯⋯",
       "dialogue_color": false,
@@ -3473,7 +3474,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3520,7 +3521,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯還要看記事本才知道行程？",
       "dialogue_color": false,
@@ -3567,7 +3568,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "不是，我記得行程，看記事本只是謹慎起見。今天下午3點⋯⋯",
       "dialogue_color": false,
@@ -3614,7 +3615,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "呵，你以為我真的不知道自己的會客行程有哪些？",
       "dialogue_color": false,
@@ -3661,7 +3662,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3708,7 +3709,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "態度。我要看你的工作態度。",
       "dialogue_color": false,
@@ -3755,7 +3756,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "那麼散漫，你還在渡假？我是讓你去馬祖渡假的？",
       "dialogue_color": false,
@@ -3802,7 +3803,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "不是的⋯⋯",
       "dialogue_color": false,
@@ -3849,7 +3850,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "這樣我要你幹嘛？",
       "dialogue_color": false,
@@ -3896,7 +3897,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "<b9>無能。</b9>",
       "dialogue_color": false,
@@ -3943,7 +3944,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "你回臺北吧，我不想看到你。",
       "dialogue_color": false,
@@ -3990,7 +3991,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "抱歉，潘董，我會改進⋯⋯",
       "dialogue_color": false,
@@ -4037,7 +4038,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "<b9>出去。</b9>",
       "dialogue_color": false,
@@ -4084,7 +4085,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯知道了，真的非常抱歉。",
       "dialogue_color": false,
@@ -4131,7 +4132,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（⋯⋯）",
       "dialogue_color": false,
@@ -4178,7 +4179,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（⋯⋯少鋒同志，你不容易啊。）",
       "dialogue_color": false,
@@ -4225,7 +4226,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4272,7 +4273,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4319,7 +4320,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "媽！我來囉！",
       "dialogue_color": false,
@@ -4366,7 +4367,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "粉圓看向一旁的你。",
       "dialogue_color": true,
@@ -4413,7 +4414,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "啊，你怎麼也在？你不是跑去馬祖玩了嗎？",
       "dialogue_color": false,
@@ -4460,7 +4461,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "不是，我不是去玩的⋯⋯",
       "dialogue_color": false,
@@ -4507,7 +4508,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "粉圓忽然朝你湊近，低聲和你說話。",
       "dialogue_color": true,
@@ -4554,7 +4555,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯啊難道是我媽強迫你提前收假回來逆？",
       "dialogue_color": false,
@@ -4601,7 +4602,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "如果是的話⋯⋯我有認識專門打勞權官司的律師喔，很厲害⋯⋯",
       "dialogue_color": false,
@@ -4648,7 +4649,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "咳咳⋯⋯",
       "dialogue_color": false,
@@ -4695,7 +4696,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -4742,7 +4743,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯粉圓啊，我去馬祖是出差，事情辦完就該回來找潘董報到，應該的。",
       "dialogue_color": false,
@@ -4789,7 +4790,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "喔喔這樣⋯⋯媽，那個⋯⋯你今天氣色看起來特別好耶！",
       "dialogue_color": false,
@@ -4836,7 +4837,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "少在那邊。",
       "dialogue_color": false,
@@ -4883,7 +4884,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "粉圓，宜蘭縣民防演練的資料，你準備得怎樣了？",
       "dialogue_color": false,
@@ -4930,7 +4931,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "很順利呀，要我現在跟你簡報嗎？",
       "dialogue_color": false,
@@ -4977,7 +4978,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（⋯⋯潘俐月的女兒，也參與了「百岳」的事務？）",
       "dialogue_color": false,
@@ -5024,7 +5025,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（少鋒說潘俐月的女兒還在讀高中，不需要特別注意。）",
       "dialogue_color": false,
@@ -5071,7 +5072,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（⋯⋯當真如此？）",
       "dialogue_color": false,
@@ -5118,7 +5119,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "粉圓把資料攤開在病床上。",
       "dialogue_color": true,
@@ -5165,7 +5166,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯大概就以上這樣啊，三兩下就搞定了。",
       "dialogue_color": false,
@@ -5212,7 +5213,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯不要太自我膨脹。",
       "dialogue_color": false,
@@ -5259,7 +5260,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "他們是看在我的面子上，才會願意配合你。",
       "dialogue_color": false,
@@ -5306,7 +5307,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "媽，你偶爾講一兩句好聽的話是會死逆？",
       "dialogue_color": false,
@@ -5353,7 +5354,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "啊不就還好我抗壓性強。換成其他人當你女兒，一定會被你逼出自閉症。",
       "dialogue_color": false,
@@ -5400,7 +5401,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "呵，你那麼自我感覺良好，還需要人誇你？",
       "dialogue_color": false,
@@ -5447,7 +5448,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "⋯⋯怎麼會有這麼嘴砲的媽媽啊？真讓人想死欸。",
       "dialogue_color": false,
@@ -5494,7 +5495,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "喔，好喔。",
       "dialogue_color": false,
@@ -5541,7 +5542,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "潘俐月冷冷看向你。",
       "dialogue_color": true,
@@ -5588,7 +5589,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "幫我把粉圓送回臺南。要死好歹回到家再死。",
       "dialogue_color": false,
@@ -5635,7 +5636,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "不要死在我病房裡，煩死了。",
       "dialogue_color": false,
@@ -5682,7 +5683,7 @@
       "speaker": "俐月"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "欸靠⋯⋯你講那什麼話！",
       "dialogue_color": false,
@@ -5729,7 +5730,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（⋯⋯）",
       "dialogue_color": false,
@@ -5776,7 +5777,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（不過，這下也得留意粉圓，她顯然也參與了「百岳」的勾當。）",
       "dialogue_color": false,
@@ -5823,7 +5824,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": "（少鋒怎麼沒和我提過這件事？）",
       "dialogue_color": false,
@@ -5870,7 +5871,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0003b.png",
+      "background": "/images/slide/background/T0003c.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -6292,8 +6293,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "地下黨"
+  ]
 }

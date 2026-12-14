@@ -1,12 +1,13 @@
 {
   "city_id": 6,
   "city_name": "臺中",
+  "title": "再會中港路",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 7
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 145,
     "before_attack": 106,
@@ -14,7 +15,7 @@
     "with_dialogue": 123
   },
   "preloads": [
-    "/images/slide/background/T0011c.png",
+    "/images/slide/background/T0011d.png",
     "/images/slide/actor/TW0105.png",
     "/images/slide/actor/TW0403.png",
     "/images/slide/actor/TW0104.png",
@@ -23,19 +24,19 @@
     "/images/slide/actor/TW0103.png",
     "/images/slide/background/BG0100.png",
     "/images/slide/actor/TW0106.png",
-    "/images/slide/background/T0043.png",
+    "/images/slide/background/T0043a.png",
     "/images/slide/actor/TW0301.png",
     "/images/slide/actor/TW0201.png",
     "/images/slide/actor/TW0203.png",
     "/images/slide/actor/TW0404.png",
-    "/images/slide/background/T0016a.png",
+    "/images/slide/background/T0016b.png",
     "/images/slide/actor/TW0402.png",
     "/images/slide/actor/TW0204.png",
-    "/images/slide/background/T0053a.png"
+    "/images/slide/background/T0053b.png"
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -82,7 +83,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -129,7 +130,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "粉圓焦慮地盯著牆上的時鐘。",
       "dialogue_color": true,
@@ -176,7 +177,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -223,7 +224,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "（雖然發了開會通知，但臺中分社的人半個都沒來⋯⋯）",
       "dialogue_color": false,
@@ -270,7 +271,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯沒差，他們愛來不來隨便！我還是有我的辦法。",
       "dialogue_color": false,
@@ -317,7 +318,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "你想怎麼做？",
       "dialogue_color": false,
@@ -364,7 +365,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "我再自己去找以前在臺中合作過的學生組織、小型民團，和一些地方勢力。",
       "dialogue_color": false,
@@ -411,7 +412,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "只要百岳的資金能下來，再加上旅美臺僑的金援，一定能做些比較積極的事情對不對！",
       "dialogue_color": false,
@@ -458,7 +459,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "我知道中部有不少退役軍警，對臺灣現在的情況很擔憂，都希望能幫自己國家做些什麼。",
       "dialogue_color": false,
@@ -505,7 +506,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "我們如果去拜訪一下他們，他們應該多少有意願幫忙。",
       "dialogue_color": false,
@@ -552,7 +553,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "好啊，人越多越好。我們就繼續往南，每個縣市都嘗試看看——",
       "dialogue_color": false,
@@ -599,7 +600,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "——！！",
       "dialogue_color": false,
@@ -646,7 +647,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "啊，歹勢，來較晚。",
       "dialogue_color": false,
@@ -693,7 +694,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這邊統合各方意見，花比較多時間啦。啊他們很多人就還是覺得潘董本人出面才可靠。",
       "dialogue_color": false,
@@ -740,7 +741,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "怕你們年輕人都愛亂搞一些有的沒的。",
       "dialogue_color": false,
@@ -787,7 +788,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "那些人講不聽啦，勸不回來，就懶得跟他們講了。",
       "dialogue_color": false,
@@ -834,7 +835,7 @@
       "speaker": "中年男子"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "我在地方上走三十幾年，義警、義消認識那麼多，加減有路用啦。",
       "dialogue_color": false,
@@ -881,7 +882,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "各校家長會、媽媽聯誼會⋯⋯這些我這邊有人可以去安排。",
       "dialogue_color": false,
@@ -928,7 +929,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "安排什麼啦，粉圓她又不是選舉要綁樁腳。",
       "dialogue_color": false,
@@ -975,7 +976,7 @@
       "speaker": "中年男子"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "雖然粉圓你以前就很活躍了，但聽到潘董忽然把事情都交給你打理，難免會怕怕的啦。",
       "dialogue_color": false,
@@ -1022,7 +1023,7 @@
       "speaker": "中年男子"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "時代不同，少年人欲出來做，要給人機會啊！做過不才知伊敢有才調？",
       "dialogue_color": false,
@@ -1069,7 +1070,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "是還不知道具體要做什麼⋯⋯但地方上一定都是有力出力！",
       "dialogue_color": false,
@@ -1116,7 +1117,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯嗯，謝謝。",
       "dialogue_color": false,
@@ -1163,7 +1164,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "粉圓揉揉眼睛。",
       "dialogue_color": true,
@@ -1210,7 +1211,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "好，開始吧！",
       "dialogue_color": false,
@@ -1257,7 +1258,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1351,7 +1352,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1398,7 +1399,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1445,7 +1446,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "目前比較可能的是：共產黨想在臺灣各地組建他們可以直接指揮的武力。",
       "dialogue_color": false,
@@ -1492,7 +1493,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "如此一來就不用假手本地勢力。只要一聲令下，就可以直接採取行動。",
       "dialogue_color": false,
@@ -1539,7 +1540,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "嗯？",
       "dialogue_color": false,
@@ -1586,7 +1587,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "怎麼了？",
       "dialogue_color": false,
@@ -1633,7 +1634,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "類似的話，范姜先生有跟我們講過喔。",
       "dialogue_color": false,
@@ -1680,7 +1681,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯原來那傢伙早就知道了啊。",
       "dialogue_color": false,
@@ -1727,7 +1728,7 @@
       "speaker": "中年男子"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "共產黨這樣是想做什麼？攻打臺灣的時候裡應外合嗎？",
       "dialogue_color": false,
@@ -1774,7 +1775,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "不一定。就算是<b9>現在</b9>，可能也有用。",
       "dialogue_color": false,
@@ -1821,7 +1822,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "他們或許打算建立一套可以直接統治臺灣各地的<b9>新秩序</b9>。",
       "dialogue_color": false,
@@ -1868,7 +1869,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "有這麼誇張嗎？",
       "dialogue_color": false,
@@ -1915,7 +1916,7 @@
       "speaker": "旺伯"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "共產黨現在只能收買臺灣本地的勢力。想做任何事，都不得不去借助他們這些人的力量。",
       "dialogue_color": false,
@@ -1962,7 +1963,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "但臺灣本地的勢力，終究還是會忌憚本國的政府和警察，不敢做些出格的事。",
       "dialogue_color": false,
@@ -2009,7 +2010,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯對，要是共產黨在臺灣各地有他們可以直接指揮的武力。",
       "dialogue_color": false,
@@ -2056,7 +2057,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "人數和武器不多也沒關係，只要政府無法根除就好。",
       "dialogue_color": false,
@@ -2103,7 +2104,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "那情勢就可能發生本質上的變化。",
       "dialogue_color": false,
@@ -2150,7 +2151,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "怎麼說？",
       "dialogue_color": false,
@@ -2197,7 +2198,7 @@
       "speaker": "中年男子"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "武器無論用不用，都能產生傷害。",
       "dialogue_color": false,
@@ -2244,7 +2245,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "哪怕只是小規模行動，比如開槍恐嚇、暗殺，或襲擊特定場所。",
       "dialogue_color": false,
@@ -2291,7 +2292,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "如果不用借助臺灣本地勢力，而是憑共產黨自己的人馬就能做到這種事⋯⋯",
       "dialogue_color": false,
@@ -2338,7 +2339,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "那麼共產黨對於臺灣各地勢力和地方政府而言，就不再只是外來的金主或合作對象。",
       "dialogue_color": false,
@@ -2385,7 +2386,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "他們會變成真正的<b9>「仲裁者」</b9>，可以更主動地剷除不配合共產黨的勢力。",
       "dialogue_color": false,
@@ -2432,7 +2433,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "要是他們進一步證明自己有能力突襲重大民生設施，甚至軍事設施⋯⋯",
       "dialogue_color": false,
@@ -2479,7 +2480,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "威脅超出警察能處理的層級，卻又不是出動憲兵或陸軍就能根除的情況。",
       "dialogue_color": false,
@@ -2526,7 +2527,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這樣對臺灣政治人物與財團構成的心理威嚇，就非常巨大了。",
       "dialogue_color": false,
@@ -2573,7 +2574,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "共和國擁有的市場與財富，本來就足以左右臺灣的貿易、媒體、選舉。",
       "dialogue_color": false,
@@ -2620,7 +2621,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "如果再加上超脫於臺灣各勢力之外、卻持續存在於臺灣的法外武力⋯⋯",
       "dialogue_color": false,
@@ -2667,7 +2668,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "那臺灣根本就被共和國實質統一了嘛！",
       "dialogue_color": false,
@@ -2714,7 +2715,7 @@
       "speaker": "婦人"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這就是共產黨在澳門和香港幹過的勾當，而且還激進多了。",
       "dialogue_color": false,
@@ -2761,7 +2762,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "紅軍遲遲拿不下臺灣，原因除了臺灣內部的叛國賊不夠靠譜以外，也因為紅軍未能在臺灣建立起一套「地下秩序」。",
       "dialogue_color": false,
@@ -2808,7 +2809,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "所以當然不能讓他們在臺灣建立這種什麼莫名其妙的恐怖秩序！",
       "dialogue_color": false,
@@ -2855,7 +2856,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯雖然這麼說，但想阻止他們，光靠法律和武力是不夠的⋯⋯",
       "dialogue_color": false,
@@ -2902,7 +2903,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -3043,7 +3044,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -3090,7 +3091,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -3137,7 +3138,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "欸，瓦旦，你怎麼忽然想來臺中港啊？",
       "dialogue_color": false,
@@ -3184,7 +3185,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "喔，那個⋯⋯仙姑說她想回老家一趟。",
       "dialogue_color": false,
@@ -3231,7 +3232,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3278,7 +3279,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯蛤？",
       "dialogue_color": false,
@@ -3325,7 +3326,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯仙姑她是臺中海線的人嘛，很久沒回老家了，希望我們陪她回家一趟。",
       "dialogue_color": false,
@@ -3372,7 +3373,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯我家⋯⋯我家是在中港路上⋯⋯不是在臺中港⋯⋯",
       "dialogue_color": false,
@@ -3419,7 +3420,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "那個⋯⋯中港路最後也會通到臺中港嘛！不用分那麼清楚，對不對？",
       "dialogue_color": false,
@@ -3466,7 +3467,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "粉圓盯著瓦旦看。",
       "dialogue_color": true,
@@ -3513,7 +3514,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "看不出來，瓦旦是不擅長說謊的類型啊⋯⋯",
       "dialogue_color": false,
@@ -3560,7 +3561,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "怎麼現在才來？",
       "dialogue_color": false,
@@ -3607,7 +3608,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "欸！？",
       "dialogue_color": false,
@@ -3654,7 +3655,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "瓦旦，你要來找范姜，幹嘛不直接告訴粉圓？",
       "dialogue_color": false,
@@ -3701,7 +3702,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "我想說他們兩個關係不好嘛⋯⋯喂，所以咧？你找我過來是要處理什麼大事？",
       "dialogue_color": false,
@@ -3748,7 +3749,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "你吃公家飯的，想說也該讓你忙一下才對。",
       "dialogue_color": false,
@@ -3795,7 +3796,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "仙姑，把你聽到的告訴他們吧。",
       "dialogue_color": false,
@@ -3842,7 +3843,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3889,7 +3890,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯晚點，共和國會派人來附近的貨櫃區，載一些「東西」去南投。",
       "dialogue_color": false,
@@ -3936,7 +3937,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "！？⋯⋯你怎麼知道這種事？",
       "dialogue_color": false,
@@ -3983,7 +3984,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "⋯⋯你就當作是神明託夢給我的吧。",
       "dialogue_color": false,
@@ -4030,7 +4031,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "那麼，接下來就交給你囉，掰。",
       "dialogue_color": false,
@@ -4077,7 +4078,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "欸不是啊！",
       "dialogue_color": false,
@@ -4124,7 +4125,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": "你又不是我長官，我也不是辦案的，沒有人授權我做這件事啊⋯⋯喂！",
       "dialogue_color": false,
@@ -4171,7 +4172,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0043.png",
+      "background": "/images/slide/background/T0043a.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -4265,7 +4266,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -4312,7 +4313,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -4359,7 +4360,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "欸，太久了吧，時間都超過了耶。你消息是不是不準啊？",
       "dialogue_color": false,
@@ -4406,7 +4407,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -4453,7 +4454,7 @@
       "speaker": "仙姑"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "！⋯⋯安靜。",
       "dialogue_color": false,
@@ -4500,7 +4501,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "來了輛卡車。",
       "dialogue_color": false,
@@ -4547,7 +4548,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "靠，真的有欸⋯⋯那邊也有人推著不知道什麼東西過來了。",
       "dialogue_color": false,
@@ -4594,7 +4595,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "這種時候應該怎麼做啊？",
       "dialogue_color": false,
@@ -4641,7 +4642,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "先觀察一下，不動聲色，聽聽他們說什麼⋯⋯",
       "dialogue_color": false,
@@ -4688,7 +4689,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "喂！那邊的，你們幹什麼！",
       "dialogue_color": false,
@@ -4735,7 +4736,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "⋯⋯我草，有人像你這麼做事的？",
       "dialogue_color": false,
@@ -4782,7 +4783,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "怪不得你長官不讓你辦案。",
       "dialogue_color": false,
@@ -4829,7 +4830,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "喔喔喔，掏傢伙出來耶，很兇喔？",
       "dialogue_color": false,
@@ -4876,7 +4877,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": "好啊，來啊！來來來你來啊！",
       "dialogue_color": false,
@@ -4923,7 +4924,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -5017,7 +5018,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -5064,7 +5065,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -5111,7 +5112,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "把這幾個人帶走。",
       "dialogue_color": false,
@@ -5158,7 +5159,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "好的，范姜哥。",
       "dialogue_color": false,
@@ -5205,7 +5206,7 @@
       "speaker": "范姜手下"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "不錯喔，幹架一哥欸。",
       "dialogue_color": false,
@@ -5252,7 +5253,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "你他媽怎麼還在啊？",
       "dialogue_color": false,
@@ -5299,7 +5300,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "旁邊有個空的貨櫃，我的人剛剛都在裡面監視喔。",
       "dialogue_color": false,
@@ -5346,7 +5347,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "光線太暗，畫面很糊，但還是把你的英姿都錄下來了。",
       "dialogue_color": false,
@@ -5393,7 +5394,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "你好意思喔？拍攝者不救？",
       "dialogue_color": false,
@@ -5440,7 +5441,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "你都直接把對方按在地上磨擦了，我救屁救？",
       "dialogue_color": false,
@@ -5487,7 +5488,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "⋯⋯忽然發現，我真正想按在地上磨擦的人是你耶。",
       "dialogue_color": false,
@@ -5534,7 +5535,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "瓦旦打開手電筒，清點貨物。",
       "dialogue_color": true,
@@ -5581,7 +5582,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5628,7 +5629,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "欸所以他們運的這個是什麼啊？不就普通的馬達而已。",
       "dialogue_color": false,
@@ -5675,7 +5676,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "主角將馬達拆開。",
       "dialogue_color": true,
@@ -5722,7 +5723,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "你看。",
       "dialogue_color": false,
@@ -5769,7 +5770,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "這零件怎麼了嗎？",
       "dialogue_color": false,
@@ -5816,7 +5817,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "槍機啊！這⋯⋯有點像狙擊槍的？這樣看起來全部數量很多喔。",
       "dialogue_color": false,
@@ -5863,7 +5864,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "主角仔細翻找。",
       "dialogue_color": true,
@@ -5910,7 +5911,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "欸你幹嘛啦，好久喔。",
       "dialogue_color": false,
@@ -5957,7 +5958,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "⋯⋯這玩意，我拿走幾個零件，不礙事吧？",
       "dialogue_color": false,
@@ -6004,7 +6005,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "拿啊，又不是我的⋯⋯欸不是，你要這個幹嘛？",
       "dialogue_color": false,
@@ -6051,7 +6052,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "不知道共匪還會整出啥么蛾子，有備無患吧？",
       "dialogue_color": false,
@@ -6098,7 +6099,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "講什麼啦，很危險欸你⋯⋯",
       "dialogue_color": false,
@@ -6145,7 +6146,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "啊？",
       "dialogue_color": false,
@@ -6192,7 +6193,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0016a.png",
+      "background": "/images/slide/background/T0016b.png",
       "before_attack": false,
       "dialogue": "快跑啊！",
       "dialogue_color": false,
@@ -6286,7 +6287,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -6333,7 +6334,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -6380,7 +6381,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "什麼鬼啦！自爆卡車耶！是在拍電影喔？",
       "dialogue_color": false,
@@ -6427,7 +6428,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "天啊⋯⋯",
       "dialogue_color": false,
@@ -6474,7 +6475,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "⋯⋯看一下，那輛卡車上有沒有人。",
       "dialogue_color": false,
@@ -6521,7 +6522,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "范姜哥，駕駛座沒人。看來是把方向盤跟油門卡死，讓車自己衝過來。",
       "dialogue_color": false,
@@ -6568,7 +6569,7 @@
       "speaker": "范姜手下"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "⋯⋯不只我們在監視他們，他們也有人在監視我們。",
       "dialogue_color": false,
@@ -6615,7 +6616,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "是要銷毀什麼證據嗎⋯⋯做過頭了吧。",
       "dialogue_color": false,
@@ -6662,7 +6663,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "恐怕本來就有兩組人馬。來交貨的那組人，不知道後面還有一組人在監視。",
       "dialogue_color": false,
@@ -6709,7 +6710,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": "嘖⋯⋯事情鬧大了。剩下的東西不管了，先撤再說。",
       "dialogue_color": false,
@@ -6756,7 +6757,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0053a.png",
+      "background": "/images/slide/background/T0053b.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -6849,8 +6850,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "再會中港路"
+  ]
 }

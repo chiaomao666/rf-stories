@@ -1,12 +1,13 @@
 {
   "city_id": 51,
   "city_name": "荃灣",
+  "title": "下午茶",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 10
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 168,
     "before_attack": 76,
@@ -7926,8 +7927,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "下午茶"
+  ]
 }

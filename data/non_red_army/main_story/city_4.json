@@ -1,12 +1,13 @@
 {
   "city_id": 4,
   "city_name": "新北",
+  "title": "少主",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 3
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 124,
     "before_attack": 74,
@@ -14,7 +15,7 @@
     "with_dialogue": 99
   },
   "preloads": [
-    "/images/slide/background/T0005a.png",
+    "/images/slide/background/T0005b.png",
     "/images/slide/actor/TW0101.png",
     "/images/slide/actor/TW0401.png",
     "/images/slide/actor/TW0106.png",
@@ -24,7 +25,7 @@
     "/images/slide/actor/TW0104.png",
     "/images/slide/actor/TW0403.png",
     "/images/slide/background/BG0100.png",
-    "/images/slide/background/T0006c.png",
+    "/images/slide/background/T0006d.png",
     "/images/slide/background/info001.png",
     "/images/slide/actor/ESC.png",
     "/images/slide/background/info002.png",
@@ -44,7 +45,7 @@
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -91,7 +92,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -138,7 +139,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "所以我現在該叫你什麼⋯⋯粉圓？還是「少主」？",
       "dialogue_color": false,
@@ -185,7 +186,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "哈哈當然是叫我粉圓啊，少主是什麼鬼⋯⋯呃。",
       "dialogue_color": false,
@@ -232,7 +233,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "嗯哼？怎麼了？",
       "dialogue_color": false,
@@ -279,7 +280,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "⋯⋯我剛剛在病房裡講的話，是不是有點不知分寸啊？",
       "dialogue_color": false,
@@ -326,7 +327,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "你媽是百岳的理事長，她不能主持會議的話，還有3個副理事長排在她後面。",
       "dialogue_color": false,
@@ -373,7 +374,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "你個屁孩跑出來說要代替你媽召開臨時會，是把百岳的理監事和組織章程都當成塑膠喔？",
       "dialogue_color": false,
@@ -420,7 +421,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "你媽也夠狠，看到你挖坑給自己跳，她直接不攔你欸。",
       "dialogue_color": false,
@@ -467,7 +468,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "啊啊啊啊啊啊⋯⋯",
       "dialogue_color": false,
@@ -514,7 +515,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "不過，這也是粉圓你的優點。",
       "dialogue_color": false,
@@ -561,7 +562,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "欸？",
       "dialogue_color": false,
@@ -608,7 +609,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "只要你確信自己能辦得到，就會不計後果地去爭取機會，對吧？",
       "dialogue_color": false,
@@ -655,7 +656,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "這種不知天高地厚的自信心，還有你認真的樣子，其實都很可愛呀。",
       "dialogue_color": false,
@@ -702,7 +703,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "所以你要保持下去，這是你獨有的個人魅力。",
       "dialogue_color": false,
@@ -749,7 +750,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "你⋯⋯",
       "dialogue_color": false,
@@ -796,7 +797,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "瓦旦微微一笑，向粉圓伸出手。",
       "dialogue_color": true,
@@ -843,7 +844,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "你是不是都用這種方式撩妹？",
       "dialogue_color": false,
@@ -890,7 +891,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "⋯⋯蛤？",
       "dialogue_color": false,
@@ -937,7 +938,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "啊你不就都很愛講一些奇怪的話到處鼓勵女生？",
       "dialogue_color": false,
@@ -984,7 +985,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "光我知道的就有佩雯啊、曉昕啊，我媽身邊的林助理啊，還有我們樓下的工友阿姨玉玲姐啊⋯⋯",
       "dialogue_color": false,
@@ -1031,7 +1032,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "欸你怎麼知⋯⋯不對，不是啊，誰跟你講這些的？",
       "dialogue_color": false,
@@ -1078,7 +1079,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "啊你不就很暖逆？你這個中央空調男。",
       "dialogue_color": false,
@@ -1125,7 +1126,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "三小啦。",
       "dialogue_color": false,
@@ -1172,7 +1173,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "好啦，不鬧你了。聽你這麼說，我還是很高興喔。",
       "dialogue_color": false,
@@ -1219,7 +1220,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "就算是渣男話術也沒關係。",
       "dialogue_color": false,
@@ -1266,7 +1267,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -1313,7 +1314,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "欸？",
       "dialogue_color": false,
@@ -1360,7 +1361,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "喔，陳大哥傳訊息來了。",
       "dialogue_color": false,
@@ -1407,7 +1408,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": "會議時間敲定了。",
       "dialogue_color": false,
@@ -1454,7 +1455,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0005a.png",
+      "background": "/images/slide/background/T0005b.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1548,7 +1549,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1595,7 +1596,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1642,7 +1643,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "感謝各位撥冗來板橋出席本次會議。",
       "dialogue_color": false,
@@ -1689,7 +1690,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "因為家母身體狀況欠佳，今天的臨時會委由我代為主持。",
       "dialogue_color": false,
@@ -1736,7 +1737,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "鑒於情勢緊急，我先請組織的專員向各位做簡報。",
       "dialogue_color": false,
@@ -1783,7 +1784,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1877,7 +1878,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1924,7 +1925,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -1971,7 +1972,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "好，你說老共會用各種準戰爭手段⋯⋯那不就是在臺灣搗亂和造謠而已嗎？",
       "dialogue_color": false,
@@ -2018,7 +2019,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "恕我直言，啊這不就他們一直都在做的事嘛，我們國家還不是都好好的？",
       "dialogue_color": false,
@@ -2065,7 +2066,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "不要危言聳聽啦，臺灣人不是被嚇大的。",
       "dialogue_color": false,
@@ -2112,7 +2113,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "既然你們都知道，那<b9>敢問你們做了什麼準備？</b9>",
       "dialogue_color": false,
@@ -2159,7 +2160,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "當然有啊⋯⋯就⋯⋯那個⋯⋯",
       "dialogue_color": false,
@@ -2206,7 +2207,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "共產黨就是要你這種反應：要你麻木，要你覺得無關痛癢，要你對他們的一舉一動毫無防備。",
       "dialogue_color": false,
@@ -2253,7 +2254,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "那些能被你們觀察到的明刀明槍，通常只是佯攻。紅軍真正的主力一直都在暗中推進。",
       "dialogue_color": false,
@@ -2300,7 +2301,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "你們的政府、軍隊、財團、地方勢力，到處都有共產黨的人，整個臺灣從上到下千瘡百孔。",
       "dialogue_color": false,
@@ -2347,7 +2348,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "共產黨就是在利用和糟蹋你們的自由。",
       "dialogue_color": false,
@@ -2394,7 +2395,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "一個如此自由的國家，有沒有相應的制度與手段來捍衛這國家的自由？",
       "dialogue_color": false,
@@ -2441,7 +2442,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "你⋯⋯你懂什麼？你瞭解臺灣嗎？有什麼資格對臺灣的事情指指點點？",
       "dialogue_color": false,
@@ -2488,7 +2489,7 @@
       "speaker": "理事"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "我或許不是特別瞭解臺灣，但我肯定比在座大多數人更瞭解臺灣的敵人。",
       "dialogue_color": false,
@@ -2535,7 +2536,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": "欸好⋯⋯各位不要火氣那麼大，我們先中場休息一下。",
       "dialogue_color": false,
@@ -2582,7 +2583,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -4462,7 +4463,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4509,7 +4510,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4556,7 +4557,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "會議總算結束了，事情也都交代下去了。今天辛苦你了啊。",
       "dialogue_color": false,
@@ -4603,7 +4604,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "主角，你講的東西滿有意思的，不錯。",
       "dialogue_color": false,
@@ -4650,7 +4651,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "不敢不敢，我能說的也就這些了。還有沒有什麼問題？",
       "dialogue_color": false,
@@ -4697,7 +4698,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "嗯，對於你，沒什麼問題。",
       "dialogue_color": false,
@@ -4744,7 +4745,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "不過⋯⋯大小姐啊，我對你倒是有點問題。",
       "dialogue_color": false,
@@ -4791,7 +4792,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "欸？",
       "dialogue_color": false,
@@ -4838,7 +4839,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "你都不覺得開這種又臭又長的會很沒效率嗎？",
       "dialogue_color": false,
@@ -4885,7 +4886,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "你們就自己慢慢玩吧，不要把我算進你們的任何計畫裡面。",
       "dialogue_color": false,
@@ -4932,7 +4933,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "欸不是啊，范姜哥你⋯⋯",
       "dialogue_color": false,
@@ -4979,7 +4980,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "幹嘛？我本來就不是百岳的人，我只是個單純的正派生意人喔。",
       "dialogue_color": false,
@@ -5026,7 +5027,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "我在對岸也還有生意，兩邊我都要來往。只是偶爾會來幫你們一把而已。",
       "dialogue_color": false,
@@ -5073,7 +5074,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "畢竟我跟你們潘董交情還是滿好的。",
       "dialogue_color": false,
@@ -5120,7 +5121,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "唉，不過今天多少有點令人失望。",
       "dialogue_color": false,
@@ -5167,7 +5168,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "這麼重要的會議，怎麼會讓自己還在唸高中的女兒來主持啊？",
       "dialogue_color": false,
@@ -5214,7 +5215,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "傻眼，如果這是她自己的公司，她愛怎麼搞都隨便。",
       "dialogue_color": false,
@@ -5261,7 +5262,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "但百岳是民團組織，不是她自家公司吧？",
       "dialogue_color": false,
@@ -5308,7 +5309,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "你也該知道這樣做不太好看吧？勸勸你媽啦。",
       "dialogue_color": false,
@@ -5355,7 +5356,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "不是⋯⋯這不是我媽的意思，是我擅自⋯⋯",
       "dialogue_color": false,
@@ -5402,7 +5403,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "當然，如果你真的有實力的話，你要把百岳搞成家族世襲制，我也沒意見喔。",
       "dialogue_color": false,
@@ -5449,7 +5450,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "畢竟搞這種要和敵人對抗的組織，還是能力比較重要，開會和投票沒什麼用。",
       "dialogue_color": false,
@@ -5496,7 +5497,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "好啦，我要趕回桃園囉，我很忙。",
       "dialogue_color": false,
@@ -5543,7 +5544,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "大小姐啊，好好想想你要把這個組織帶到哪裡去吧。",
       "dialogue_color": false,
@@ -5590,7 +5591,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "看看你身邊這些大人。大人的惡意是很可怕的，兩岸都是如此。",
       "dialogue_color": false,
@@ -5637,7 +5638,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "就這樣吧，掰囉。",
       "dialogue_color": false,
@@ -5684,7 +5685,7 @@
       "speaker": "范姜"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -5731,7 +5732,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": "呃⋯⋯欸？",
       "dialogue_color": false,
@@ -5778,7 +5779,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0006c.png",
+      "background": "/images/slide/background/T0006d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -5871,8 +5872,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "少主"
+  ]
 }

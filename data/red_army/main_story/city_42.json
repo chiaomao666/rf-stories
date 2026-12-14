@@ -1,12 +1,13 @@
 {
   "city_id": 42,
   "city_name": "深水埗",
+  "title": "腸粉",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 3
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 172,
     "before_attack": 134,
@@ -8112,8 +8113,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "腸粉"
+  ]
 }

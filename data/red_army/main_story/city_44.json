@@ -1,12 +1,13 @@
 {
   "city_id": 44,
   "city_name": "觀塘",
+  "title": "暴徒",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 1
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 107,
     "before_attack": 88,
@@ -5050,8 +5051,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "暴徒"
+  ]
 }

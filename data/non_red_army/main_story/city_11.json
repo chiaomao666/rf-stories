@@ -1,12 +1,13 @@
 {
   "city_id": 11,
   "city_name": "嘉義",
+  "title": "訊號不太好",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 11
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 166,
     "before_attack": 77,
@@ -14,7 +15,7 @@
     "with_dialogue": 148
   },
   "preloads": [
-    "/images/slide/background/T0011c.png",
+    "/images/slide/background/T0011d.png",
     "/images/slide/actor/TW0101.png",
     "/images/slide/actor/TW0401.png",
     "/images/slide/actor/TW0103.png",
@@ -22,7 +23,7 @@
     "/images/slide/actor/TW0106.png",
     "/images/slide/actor/TW0104.png",
     "/images/slide/actor/TW0403.png",
-    "/images/slide/background/T0070.png",
+    "/images/slide/background/T0070a.png",
     "/images/slide/actor/HK0104b.png",
     "/images/slide/actor/HK0102.png",
     "/images/slide/background/BG0100.png",
@@ -32,7 +33,7 @@
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -79,7 +80,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -126,7 +127,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "好像到了南部，太陽就變大了，是錯覺嗎？",
       "dialogue_color": false,
@@ -173,7 +174,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "剛剛經過市區的噴水池，就好想跳進去喔。",
       "dialogue_color": false,
@@ -220,7 +221,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "話說，主角，你的臉頰怎麼被劃傷了啊？",
       "dialogue_color": false,
@@ -267,7 +268,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯我拿瓦旦的佩刀起來欣賞，不小心劃到臉。",
       "dialogue_color": false,
@@ -314,7 +315,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "嗯？什麼時候啊，怎麼沒跟我講？",
       "dialogue_color": false,
@@ -361,7 +362,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "小傷，就不提了。",
       "dialogue_color": false,
@@ -408,7 +409,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "我說粉圓，你最近要特別謹慎，注意自己安全，少搭理陌生人。",
       "dialogue_color": false,
@@ -455,7 +456,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "欸？發生什麼事了嗎？",
       "dialogue_color": false,
@@ -502,7 +503,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "沒事⋯⋯小心駛得萬年船。",
       "dialogue_color": false,
@@ -549,7 +550,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "如果百岳是敵人的目標，你自然要注意自身安危。",
       "dialogue_color": false,
@@ -596,7 +597,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "喔⋯⋯",
       "dialogue_color": false,
@@ -643,7 +644,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "放心啦，粉圓不但不會隨便搭理別人，也沒有人想要搭理她。",
       "dialogue_color": false,
@@ -690,7 +691,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "她這種怪人喔，在學校裡面應該是邊緣人。",
       "dialogue_color": false,
@@ -737,7 +738,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "粉圓暴捶瓦旦。",
       "dialogue_color": true,
@@ -784,7 +785,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "你才邊緣！你全家都邊緣！",
       "dialogue_color": false,
@@ -831,7 +832,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "兇欸你⋯⋯可是我真的很少看到你跟同齡的女孩子聊天啊。",
       "dialogue_color": false,
@@ -878,7 +879,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "明明就有好嗎！我現在就召喚她出來給你看！",
       "dialogue_color": false,
@@ -925,7 +926,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -972,7 +973,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1019,7 +1020,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "粉圓撥打視訊通話。",
       "dialogue_color": true,
@@ -1066,7 +1067,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1113,7 +1114,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "⋯⋯粉圓？",
       "dialogue_color": false,
@@ -1160,7 +1161,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "哈囉！嘉欣！香港那裡還好嗎？",
       "dialogue_color": false,
@@ -1207,7 +1208,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "好久不見，我很想你吶！",
       "dialogue_color": false,
@@ -1254,7 +1255,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "⋯⋯好。",
       "dialogue_color": false,
@@ -1301,7 +1302,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "這熱情程度落差也太大。",
       "dialogue_color": false,
@@ -1348,7 +1349,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "這位是誰啊？感覺她跟你很不熟耶。",
       "dialogue_color": false,
@@ -1395,7 +1396,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "我們明明就很熟好嗎。",
       "dialogue_color": false,
@@ -1442,7 +1443,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "她是嘉欣，是我很好的朋友！",
       "dialogue_color": false,
@@ -1489,7 +1490,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "她在香港那邊是很紅的時事評論家喔。",
       "dialogue_color": false,
@@ -1536,7 +1537,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "⋯⋯不，我是畫師。",
       "dialogue_color": false,
@@ -1583,7 +1584,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "誰是評論家⋯⋯我只是說話好難聽。",
       "dialogue_color": false,
@@ -1630,7 +1631,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "我知道啦，哈哈哈，我的社群頭像就是嘉欣畫的喔！",
       "dialogue_color": false,
@@ -1677,7 +1678,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "可是沒辦法，她畫的東西就都不紅啊哈哈哈⋯⋯",
       "dialogue_color": false,
@@ -1724,7 +1725,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "<b9>我頂你個肺。</b9>",
       "dialogue_color": false,
@@ -1771,7 +1772,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": true,
       "dialogue": "蛤？什麼意思？",
       "dialogue_color": false,
@@ -1865,7 +1866,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1912,7 +1913,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "嘉欣？⋯⋯欸？⋯⋯欸？！！",
       "dialogue_color": false,
@@ -1959,7 +1960,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "她剛剛是氣到下線了喔？你被人家討厭囉。",
       "dialogue_color": false,
@@ -2006,7 +2007,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "香港人都是這樣講話的嗎？好酷。",
       "dialogue_color": false,
@@ -2053,7 +2054,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "怎麼忽然沒wifi了？我手機也連不上網路？",
       "dialogue_color": false,
@@ -2100,7 +2101,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "——！！⋯⋯什麼？",
       "dialogue_color": false,
@@ -2147,7 +2148,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "瓦旦敲了幾下電腦鍵盤。",
       "dialogue_color": true,
@@ -2194,7 +2195,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "靠，真的連不上去。",
       "dialogue_color": false,
@@ -2241,7 +2242,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "你手機網路還能用嗎？",
       "dialogue_color": false,
@@ -2288,7 +2289,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "主角看了看手機。",
       "dialogue_color": true,
@@ -2335,7 +2336,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "斷網了。",
       "dialogue_color": false,
@@ -2382,7 +2383,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "不光是斷網⋯⋯手機信號都沒了。",
       "dialogue_color": false,
@@ -2429,7 +2430,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "真的耶！電話都打不出去了。",
       "dialogue_color": false,
@@ -2476,7 +2477,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "有線電話好像還可以用，我想辦法聯絡看看電信公司和我們單位。",
       "dialogue_color": false,
@@ -2523,7 +2524,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "瓦旦撥了幾通電話確認情況。",
       "dialogue_color": true,
@@ -2570,7 +2571,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -2617,7 +2618,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "他們怎麼說？",
       "dialogue_color": false,
@@ -2664,7 +2665,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "工程師說：因為不明原因，造成我們這一帶的基地臺大規模故障。",
       "dialogue_color": false,
@@ -2711,7 +2712,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "聽說燒壞的都是同一款零件⋯⋯他講太專業的詞我也聽不太懂。",
       "dialogue_color": false,
@@ -2758,7 +2759,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "要不要猜猜這款零件的原產地在哪裡？",
       "dialogue_color": false,
@@ -2805,7 +2806,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯不想猜了。",
       "dialogue_color": false,
@@ -2852,7 +2853,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "共和國吧。",
       "dialogue_color": false,
@@ -2899,7 +2900,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "讚喔，防不勝防吧。",
       "dialogue_color": false,
@@ -2946,7 +2947,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "破玩意也不至於同一時間故障吧，還選在同一個地方？",
       "dialogue_color": false,
@@ -2993,7 +2994,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯他們說多久能修好？",
       "dialogue_color": false,
@@ -3040,7 +3041,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這次情況有點嚴重，搞不好要一兩天才能恢復。",
       "dialogue_color": false,
@@ -3087,7 +3088,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3134,7 +3135,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這或許是試探性的攻擊，在為日後可能發動的大規模通訊癱瘓進行預演。",
       "dialogue_color": false,
@@ -3181,7 +3182,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "不得不說，共產黨講求實務驗證的精神的確令人敬畏。",
       "dialogue_color": false,
@@ -3228,7 +3229,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "這方面臺灣還是差了些。",
       "dialogue_color": false,
@@ -3275,7 +3276,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "⋯⋯他們可以不要把科學實證精神用在欺負別人上面嗎。",
       "dialogue_color": false,
@@ -3322,7 +3323,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "<i>啪唧——</i>",
       "dialogue_color": true,
@@ -3369,7 +3370,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "又是怎樣啦！",
       "dialogue_color": false,
@@ -3416,7 +3417,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "樓下好像有人砸破窗戶闖進來！",
       "dialogue_color": false,
@@ -3463,7 +3464,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "最好是有那麼巧喔，什麼鳥事都一起發生？",
       "dialogue_color": false,
@@ -3510,7 +3511,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": "是敵襲！準備應戰！",
       "dialogue_color": false,
@@ -3557,7 +3558,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -3651,7 +3652,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -3698,7 +3699,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -3745,7 +3746,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "剛剛不是很囂張？",
       "dialogue_color": false,
@@ -3792,7 +3793,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "嘴巴很厲害嘛⋯⋯繼續啊。",
       "dialogue_color": false,
@@ -3839,7 +3840,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "我日你大爺！我日你大爺的！",
       "dialogue_color": false,
@@ -3886,7 +3887,7 @@
       "speaker": "暴徒"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "你們這些日本人生出來的臺灣雜種狗！狗日的漢奸！",
       "dialogue_color": false,
@@ -3933,7 +3934,7 @@
       "speaker": "暴徒"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "什麼意思？干日本什麼事⋯⋯",
       "dialogue_color": false,
@@ -3980,7 +3981,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "漢奸？奸你老師啦，我連漢人都不是欸。",
       "dialogue_color": false,
@@ -4027,7 +4028,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -4074,7 +4075,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "主角⋯⋯",
       "dialogue_color": false,
@@ -4121,7 +4122,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "這次來襲擊我們的，不是臺灣人欸。",
       "dialogue_color": false,
@@ -4168,7 +4169,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "嗯，是從共和國來的人。",
       "dialogue_color": false,
@@ -4215,7 +4216,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "（又是趙彤派來的人？）",
       "dialogue_color": false,
@@ -4262,7 +4263,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "（雖然我本來就不奢望共產黨人信守承諾⋯⋯）",
       "dialogue_color": false,
@@ -4309,7 +4310,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "（但總覺得趙彤的個性，不像是話才說完就會自打耳光的人。）",
       "dialogue_color": false,
@@ -4356,7 +4357,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "（萬一他們不是趙彤的人，而是另一個系統的人⋯⋯那就更棘手了。）",
       "dialogue_color": false,
@@ -4403,7 +4404,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "⋯⋯粉圓，你剛才和朋友的視頻對話被打斷了是吧？",
       "dialogue_color": false,
@@ -4450,7 +4451,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "我或許有辦法讓你連上網。",
       "dialogue_color": false,
@@ -4497,7 +4498,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "主角打開背包裡的設備，開始架設器材、調整參數。",
       "dialogue_color": true,
@@ -4544,7 +4545,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "好了，直連衛星的互聯網。你又能上網了。",
       "dialogue_color": false,
@@ -4591,7 +4592,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "太強了吧！組織怎麼連這種設備都有！",
       "dialogue_color": false,
@@ -4638,7 +4639,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "共產黨幹的破事看多了，就得想辦法未雨綢繆。",
       "dialogue_color": false,
@@ -4685,7 +4686,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4732,7 +4733,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4779,7 +4780,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "粉圓再次撥打視訊通話。",
       "dialogue_color": true,
@@ -4826,7 +4827,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -4873,7 +4874,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "嘉欣！",
       "dialogue_color": false,
@@ -4920,7 +4921,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯乜料？",
       "dialogue_color": false,
@@ -4967,7 +4968,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "她看起來不太想理你喔。",
       "dialogue_color": false,
@@ -5014,7 +5015,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "抱歉剛剛我們這裡忽然沒網路了，手機也沒訊號。",
       "dialogue_color": false,
@@ -5061,7 +5062,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "還突然有好多奇怪的人跑進來要打我們，好可怕喔。",
       "dialogue_color": false,
@@ -5108,7 +5109,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯幾好笑。",
       "dialogue_color": false,
@@ -5155,7 +5156,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "欸？",
       "dialogue_color": false,
@@ -5202,7 +5203,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "聽起來好似香港。",
       "dialogue_color": false,
@@ -5249,7 +5250,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯呃我笑不出來。",
       "dialogue_color": false,
@@ -5296,7 +5297,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "我看臺灣有不少壞消息。",
       "dialogue_color": false,
@@ -5343,7 +5344,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "消息本來就有好有壞嘛⋯⋯",
       "dialogue_color": false,
@@ -5390,7 +5391,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "你在香港那邊可不可以幫臺灣多講點話？",
       "dialogue_color": false,
@@ -5437,7 +5438,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5484,7 +5485,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "我真係恭喜你呀。",
       "dialogue_color": false,
@@ -5531,7 +5532,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "你覺得「外人如何看待臺灣」成件事對你臺灣人好重要？",
       "dialogue_color": false,
@@ -5578,7 +5579,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "這幾年好多人幫香港講話，話香港加油、撐香港。",
       "dialogue_color": false,
@@ -5625,7 +5626,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "然後，你幾時看到香港真正光復？",
       "dialogue_color": false,
@@ -5672,7 +5673,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -5719,7 +5720,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯我知道你講話很直啦。",
       "dialogue_color": false,
@@ -5766,7 +5767,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "但我也不是天真，我只是相信能找到改變未來的方法。",
       "dialogue_color": false,
@@ -5813,7 +5814,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "雖然眼前有很多問題，但是一定有辦法解決的。",
       "dialogue_color": false,
@@ -5860,7 +5861,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯被你解決？",
       "dialogue_color": false,
@@ -5907,7 +5908,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "被我們這種人解決。",
       "dialogue_color": false,
@@ -5954,7 +5955,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "我知道臺灣人和香港人有很多不同。",
       "dialogue_color": false,
@@ -6001,7 +6002,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "香港人很習慣英國帶來的行政和法律體系。",
       "dialogue_color": false,
@@ -6048,7 +6049,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "共產黨占據香港後，就利用香港人對體制的這種信任與依賴。",
       "dialogue_color": false,
@@ -6095,7 +6096,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "用虛假的議會、司法、警察制度，把一整代的香港人騙進牢籠裡。",
       "dialogue_color": false,
@@ -6142,7 +6143,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "共產黨也想利用民主的漏洞來消滅臺灣的民主，但他們不會成功的。",
       "dialogue_color": false,
@@ -6189,7 +6190,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "和香港相比，臺灣是比較亞洲式的社會，法律與體制有許多不確定性。",
       "dialogue_color": false,
@@ -6236,7 +6237,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "雖然這樣聽起來好像不是很現代化⋯⋯有不少弊病存在。",
       "dialogue_color": false,
@@ -6283,7 +6284,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "但也因此，數百年來，臺灣人並不會盲目相信體制，而是靠自己的努力來排除危難。",
       "dialogue_color": false,
@@ -6330,7 +6331,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "這也就是我看到的未來。",
       "dialogue_color": false,
@@ -6377,7 +6378,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6424,7 +6425,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯同意。",
       "dialogue_color": false,
@@ -6471,7 +6472,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "提醒你：共和國在處理香港問題與臺灣問題上，動用的人力和資源<b9>有太多重疊的地方</b9>。",
       "dialogue_color": false,
@@ -6518,7 +6519,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "當年共產黨為了鎮壓香港的大革命，被迫中斷對臺灣的工作，這件事相信你都知道。",
       "dialogue_color": false,
@@ -6565,7 +6566,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "反之亦然。",
       "dialogue_color": false,
@@ -6612,7 +6613,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6659,7 +6660,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -6706,7 +6707,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯旁邊的。",
       "dialogue_color": false,
@@ -6753,7 +6754,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "主角。",
       "dialogue_color": false,
@@ -6800,7 +6801,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯你叫我？",
       "dialogue_color": false,
@@ -6847,7 +6848,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "怎麼知道我名字？",
       "dialogue_color": false,
@@ -6894,7 +6895,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "在不久的將來，你會來香港。",
       "dialogue_color": false,
@@ -6941,7 +6942,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "⋯⋯香港好快又有大事要發生。",
       "dialogue_color": false,
@@ -6988,7 +6989,7 @@
       "speaker": "嘉欣"
     },
     {
-      "background": "/images/slide/background/T0070.png",
+      "background": "/images/slide/background/T0070a.png",
       "before_attack": false,
       "dialogue": "See you then.",
       "dialogue_color": false,
@@ -7082,7 +7083,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -7129,7 +7130,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "欸！嘉欣你沒有跟我說掰掰就掛我電話！",
       "dialogue_color": false,
@@ -7176,7 +7177,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "粉圓轉頭盯著主角。",
       "dialogue_color": true,
@@ -7223,7 +7224,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "⋯⋯主角，你什麼時候認識嘉欣的⋯⋯",
       "dialogue_color": false,
@@ -7270,7 +7271,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "我不認識這人啊⋯⋯",
       "dialogue_color": false,
@@ -7317,7 +7318,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "（該不會⋯⋯組織有什麼事還沒告訴我？）",
       "dialogue_color": false,
@@ -7364,7 +7365,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "可悲，朋友就在少了，還被主角搶走。",
       "dialogue_color": false,
@@ -7411,7 +7412,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "粉圓你做人要有品一點喔，不要吃醋啦。",
       "dialogue_color": false,
@@ -7458,7 +7459,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "你一天不講話嘴巴是會長出福壽螺逆！",
       "dialogue_color": false,
@@ -7505,7 +7506,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "我要把你舌頭割下來！還要拿去沾薑末糖粉醬油膏⋯⋯",
       "dialogue_color": false,
@@ -7552,7 +7553,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "咳咳⋯⋯",
       "dialogue_color": false,
@@ -7599,7 +7600,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "剛剛你們視訊的時候，仙姑有聯絡我喔。",
       "dialogue_color": false,
@@ -7646,7 +7647,7 @@
       "speaker": "瓦旦"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "啊⋯⋯",
       "dialogue_color": false,
@@ -7693,7 +7694,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": "她知道范姜哥人在哪裡了？",
       "dialogue_color": false,
@@ -7740,7 +7741,7 @@
       "speaker": "粉圓"
     },
     {
-      "background": "/images/slide/background/T0011c.png",
+      "background": "/images/slide/background/T0011d.png",
       "before_attack": false,
       "dialogue": null,
       "dialogue_color": false,
@@ -7833,8 +7834,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "訊號不太好"
+  ]
 }

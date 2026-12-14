@@ -1,12 +1,13 @@
 {
   "city_id": 8,
   "city_name": "彰化",
+  "title": "威力偵察",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 9
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 115,
     "before_attack": 99,
@@ -5428,8 +5429,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "威力偵察"
+  ]
 }

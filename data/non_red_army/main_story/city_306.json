@@ -1,12 +1,13 @@
 {
   "city_id": 306,
   "city_name": "西雙版納",
+  "title": "穆斯林",
   "chapter": {
     "name": "東南亞篇",
     "number": "III",
     "serial": 7
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 256,
     "before_attack": 176,
@@ -12070,8 +12071,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "穆斯林"
+  ]
 }

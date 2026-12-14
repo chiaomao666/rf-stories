@@ -1,12 +1,13 @@
 {
   "city_id": 23,
   "city_name": "胡志明市",
+  "title": "顧問",
   "chapter": {
     "name": "東南亞篇",
     "number": "III",
     "serial": 1
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 219,
     "before_attack": 100,
@@ -10322,8 +10323,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "顧問"
+  ]
 }

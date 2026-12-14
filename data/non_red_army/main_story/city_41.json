@@ -1,12 +1,13 @@
 {
   "city_id": 41,
   "city_name": "油尖旺",
+  "title": "失控",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 4
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 118,
     "before_attack": 79,
@@ -5581,8 +5582,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "失控"
+  ]
 }

@@ -1,12 +1,13 @@
 {
   "city_id": 40,
-  "city_name": "香港乞丐特區",
+  "city_name": "九龍城",
+  "title": "城寨",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 5
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 164,
     "before_attack": 127,
@@ -7735,8 +7736,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "城寨"
+  ]
 }

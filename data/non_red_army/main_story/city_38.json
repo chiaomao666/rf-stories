@@ -1,12 +1,13 @@
 {
   "city_id": 38,
-  "city_name": "士多兵團墳場",
+  "city_name": "柴灣",
+  "title": "香港",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 13
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 340,
     "before_attack": 130,
@@ -14,7 +15,7 @@
     "with_dialogue": 269
   },
   "preloads": [
-    "/images/slide/background/T0015a.png",
+    "/images/slide/background/T0015c.png",
     "/images/slide/actor/HKXA.png",
     "/images/slide/background/BG0100.png",
     "/images/slide/background/T0106.png",
@@ -40,7 +41,7 @@
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -87,7 +88,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -134,7 +135,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -181,7 +182,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "目前冇任何目擊者睇到嘉欣。<br/>（目前沒有任何目擊者看到嘉欣。）",
       "dialogue_color": false,
@@ -228,7 +229,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但⋯⋯鰂魚涌嘅百嘉新邨，有我哋嘅人。<br/>（但⋯⋯鰂魚涌的百嘉新邨，有我們的人。）",
       "dialogue_color": false,
@@ -275,7 +276,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "我收到一份百嘉新邨近幾個月住戶入伙遷出名單，對你有冇用？",
       "dialogue_color": false,
@@ -322,7 +323,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "發給我吧。",
       "dialogue_color": false,
@@ -369,7 +370,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "幫助挺大⋯⋯要沒這東西，我們真只能外頭乾等。",
       "dialogue_color": false,
@@ -416,7 +417,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -463,7 +464,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "抱歉，于征劫獄的事我顧不上⋯⋯",
       "dialogue_color": false,
@@ -510,7 +511,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -557,7 +558,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯你覺得對香港嘅革命嚟講，救于征定救嘉欣邊樣更重要？<br/>（⋯⋯你覺得對香港的革命而言，救于征和救嘉欣哪件事比較重要？）",
       "dialogue_color": false,
@@ -604,7 +605,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -651,7 +652,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "對你們的目的而言，是救于征比較重要。",
       "dialogue_color": false,
@@ -698,7 +699,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "嘉欣是一個人，而于征是一個契機。",
       "dialogue_color": false,
@@ -745,7 +746,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "嘉欣如果出了事，她只會變成名單上的其中一個名字。",
       "dialogue_color": false,
@@ -792,7 +793,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但于征要是沒搶過來，你們很多事情都會推遲。",
       "dialogue_color": false,
@@ -839,7 +840,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "對於你們在做的事，時間才是最寶貴的，因為機會錯過就沒了、人心就散了。",
       "dialogue_color": false,
@@ -886,7 +887,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -933,7 +934,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "咁你點解揀救嘉欣？<br/>（那你為什麼選擇救嘉欣？）",
       "dialogue_color": false,
@@ -980,7 +981,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -1027,7 +1028,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯人本身就冇咁理性。<br/>（⋯⋯人本來就沒那麼理性。）",
       "dialogue_color": false,
@@ -1074,7 +1075,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "將人嘅不理性計算埋先，先至係真正嘅理性。<br/>（把人的不理性也計算進去，才是真正的理性。）",
       "dialogue_color": false,
@@ -1121,7 +1122,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "真相係：失去嘉欣會令我哋好憤怒，而于征對我哋嚟講乜嘢都唔係。<br/>（真相是：失去嘉欣會讓我們很憤怒，而于征對我們而言什麼都不是。）",
       "dialogue_color": false,
@@ -1168,7 +1169,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "我哋可以花好多時間去諗呢種憤怒嘅原因同意義係咩。<br/>（我們可以花很多時間去思考這種憤怒的理由與意義何在。）",
       "dialogue_color": false,
@@ -1215,7 +1216,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但憤怒係真嘅，佢唔會呃人。<br/>（但憤怒是真的，它不會騙人。）",
       "dialogue_color": false,
@@ -1262,7 +1263,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "就算過幾千年，能令歷史翻頁嘅仍然係呢種憤怒。<br/>（縱使再過幾千年，能讓歷史翻頁的仍然會是這種憤怒。）",
       "dialogue_color": false,
@@ -1309,7 +1310,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "主角⋯⋯偶爾順應你嘅憤怒。<br/>（主角⋯⋯偶爾順應你的憤怒吧。）",
       "dialogue_color": false,
@@ -1356,7 +1357,7 @@
       "speaker": "寨主"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -16019,8 +16020,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "香港"
+  ]
 }

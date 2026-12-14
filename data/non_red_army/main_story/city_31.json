@@ -1,12 +1,13 @@
 {
   "city_id": 31,
   "city_name": "老街",
+  "title": "红衣服",
   "chapter": {
     "name": "東南亞篇",
     "number": "III",
     "serial": 9
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 326,
     "before_attack": 271,
@@ -15357,8 +15358,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "红衣服"
+  ]
 }

@@ -1,12 +1,13 @@
 {
   "city_id": 45,
   "city_name": "西貢",
+  "title": "善惡",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 6
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 216,
     "before_attack": 111,
@@ -10182,8 +10183,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "善惡"
+  ]
 }

@@ -1,21 +1,24 @@
 {
-  "fetched_at": "2026-09-08T07:40:17+00:00",
+  "fetched_at": "2026-12-14T14:01:10+00:00",
   "source": "api.komisureiya.com",
-  "user_id": 882578,
+  "user_id": 831868,
+  "anonymized": true,
   "variant": "red_army",
   "nation": {
     "id": 1,
     "name": "紅軍"
   },
-  "cities_total": 271,
-  "cities_probed": 58,
-  "cities_with_story": 51,
+  "cities_total": 273,
+  "cities_probed": 62,
+  "cities_with_story": 55,
   "cities_empty": 7,
   "nation_slides": 26,
   "cities": [
     {
       "city_id": 2,
       "city_name": "馬祖",
+      "position": 10,
+      "title": "扮花臉",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 1,
@@ -23,13 +26,13 @@
       "total": 151,
       "before_attack": 96,
       "after_attack": 55,
-      "with_dialogue": 129,
-      "position": 10,
-      "title": "扮花臉"
+      "with_dialogue": 129
     },
     {
       "city_id": 3,
       "city_name": "基隆",
+      "position": 20,
+      "title": "地下黨",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 2,
@@ -37,13 +40,13 @@
       "total": 133,
       "before_attack": 42,
       "after_attack": 91,
-      "with_dialogue": 110,
-      "position": 20,
-      "title": "地下黨"
+      "with_dialogue": 110
     },
     {
       "city_id": 4,
       "city_name": "新北",
+      "position": 30,
+      "title": "初次見面？",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 3,
@@ -51,13 +54,13 @@
       "total": 133,
       "before_attack": 49,
       "after_attack": 84,
-      "with_dialogue": 106,
-      "position": 30,
-      "title": "初次見面？"
+      "with_dialogue": 106
     },
     {
       "city_id": 307,
       "city_name": "桃園",
+      "position": 40,
+      "title": "反動派",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 4,
@@ -65,13 +68,13 @@
       "total": 129,
       "before_attack": 81,
       "after_attack": 48,
-      "with_dialogue": 110,
-      "position": 40,
-      "title": "反動派"
+      "with_dialogue": 110
     },
     {
       "city_id": 308,
       "city_name": "新竹",
+      "position": 50,
+      "title": "不相為謀",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 5,
@@ -79,13 +82,13 @@
       "total": 211,
       "before_attack": 189,
       "after_attack": 22,
-      "with_dialogue": 190,
-      "position": 50,
-      "title": "不相為謀"
+      "with_dialogue": 190
     },
     {
       "city_id": 5,
       "city_name": "苗栗",
+      "position": 60,
+      "title": "同志",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 6,
@@ -93,13 +96,13 @@
       "total": 136,
       "before_attack": 86,
       "after_attack": 50,
-      "with_dialogue": 114,
-      "position": 60,
-      "title": "同志"
+      "with_dialogue": 114
     },
     {
       "city_id": 6,
       "city_name": "臺中",
+      "position": 70,
+      "title": "揠苗助長",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 7,
@@ -107,13 +110,13 @@
       "total": 166,
       "before_attack": 124,
       "after_attack": 42,
-      "with_dialogue": 152,
-      "position": 70,
-      "title": "揠苗助長"
+      "with_dialogue": 152
     },
     {
       "city_id": 7,
       "city_name": "南投",
+      "position": 80,
+      "title": "禍根",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 8,
@@ -121,13 +124,13 @@
       "total": 143,
       "before_attack": 120,
       "after_attack": 23,
-      "with_dialogue": 123,
-      "position": 80,
-      "title": "禍根"
+      "with_dialogue": 123
     },
     {
       "city_id": 8,
       "city_name": "彰化",
+      "position": 90,
+      "title": "威力偵察",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 9,
@@ -135,13 +138,13 @@
       "total": 115,
       "before_attack": 99,
       "after_attack": 16,
-      "with_dialogue": 104,
-      "position": 90,
-      "title": "威力偵察"
+      "with_dialogue": 104
     },
     {
       "city_id": 10,
       "city_name": "雲林",
+      "position": 100,
+      "title": "東風",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 10,
@@ -149,13 +152,13 @@
       "total": 162,
       "before_attack": 118,
       "after_attack": 44,
-      "with_dialogue": 148,
-      "position": 100,
-      "title": "東風"
+      "with_dialogue": 148
     },
     {
       "city_id": 11,
       "city_name": "嘉義",
+      "position": 110,
+      "title": "黃雀在後",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 11,
@@ -163,13 +166,13 @@
       "total": 142,
       "before_attack": 63,
       "after_attack": 79,
-      "with_dialogue": 121,
-      "position": 110,
-      "title": "黃雀在後"
+      "with_dialogue": 121
     },
     {
       "city_id": 12,
       "city_name": "臺南",
+      "position": 120,
+      "title": "突圍",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 12,
@@ -177,13 +180,13 @@
       "total": 152,
       "before_attack": 54,
       "after_attack": 98,
-      "with_dialogue": 125,
-      "position": 120,
-      "title": "突圍"
+      "with_dialogue": 125
     },
     {
       "city_id": 13,
       "city_name": "高雄",
+      "position": 130,
+      "title": "白眼狼",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 13,
@@ -191,13 +194,13 @@
       "total": 123,
       "before_attack": 47,
       "after_attack": 76,
-      "with_dialogue": 108,
-      "position": 130,
-      "title": "白眼狼"
+      "with_dialogue": 108
     },
     {
       "city_id": 473,
       "city_name": "澎湖",
+      "position": 135,
+      "title": "澎湖水道",
       "chapter_name": "探險",
       "chapter_number": "",
       "chapter_serial": 1,
@@ -205,13 +208,13 @@
       "total": 30,
       "before_attack": 29,
       "after_attack": 1,
-      "with_dialogue": 25,
-      "position": 135,
-      "title": "澎湖水道"
+      "with_dialogue": 25
     },
     {
       "city_id": 1,
       "city_name": "臺北",
+      "position": 140,
+      "title": "偽善",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 14,
@@ -219,13 +222,13 @@
       "total": 117,
       "before_attack": 35,
       "after_attack": 82,
-      "with_dialogue": 105,
-      "position": 140,
-      "title": "偽善"
+      "with_dialogue": 105
     },
     {
       "city_id": 15,
       "city_name": "宜蘭",
+      "position": 150,
+      "title": "上兵伐謀",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 15,
@@ -233,13 +236,13 @@
       "total": 110,
       "before_attack": 96,
       "after_attack": 14,
-      "with_dialogue": 92,
-      "position": 150,
-      "title": "上兵伐謀"
+      "with_dialogue": 92
     },
     {
       "city_id": 16,
       "city_name": "花蓮",
+      "position": 160,
+      "title": "臺灣人",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 16,
@@ -247,13 +250,13 @@
       "total": 150,
       "before_attack": 138,
       "after_attack": 12,
-      "with_dialogue": 137,
-      "position": 160,
-      "title": "臺灣人"
+      "with_dialogue": 137
     },
     {
       "city_id": 17,
       "city_name": "臺東",
+      "position": 170,
+      "title": "英雄",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 17,
@@ -261,13 +264,13 @@
       "total": 98,
       "before_attack": 23,
       "after_attack": 75,
-      "with_dialogue": 87,
-      "position": 170,
-      "title": "英雄"
+      "with_dialogue": 87
     },
     {
       "city_id": 19,
       "city_name": "屏東",
+      "position": 180,
+      "title": "輓歌",
       "chapter_name": "臺灣篇",
       "chapter_number": "I",
       "chapter_serial": 18,
@@ -275,13 +278,13 @@
       "total": 130,
       "before_attack": 79,
       "after_attack": 51,
-      "with_dialogue": 112,
-      "position": 180,
-      "title": "輓歌"
+      "with_dialogue": 112
     },
     {
       "city_id": 474,
       "city_name": "東沙",
+      "position": 185,
+      "title": "東沙群島",
       "chapter_name": "探險",
       "chapter_number": "",
       "chapter_serial": 2,
@@ -289,13 +292,13 @@
       "total": 28,
       "before_attack": 27,
       "after_attack": 1,
-      "with_dialogue": 23,
-      "position": 185,
-      "title": "東沙群島"
+      "with_dialogue": 23
     },
     {
       "city_id": 21,
       "city_name": "佬沃",
+      "position": 190,
+      "title": "大博弈",
       "chapter_name": "菲律賓特別篇",
       "chapter_number": "",
       "chapter_serial": 1,
@@ -303,13 +306,13 @@
       "total": 290,
       "before_attack": 231,
       "after_attack": 59,
-      "with_dialogue": 258,
-      "position": 190,
-      "title": "大博弈"
+      "with_dialogue": 258
     },
     {
       "city_id": 20,
       "city_name": "馬尼拉",
+      "position": 200,
+      "title": "馬尼拉之夜",
       "chapter_name": "菲律賓特別篇",
       "chapter_number": "",
       "chapter_serial": 2,
@@ -317,13 +320,13 @@
       "total": 149,
       "before_attack": 77,
       "after_attack": 72,
-      "with_dialogue": 131,
-      "position": 200,
-      "title": "馬尼拉之夜"
+      "with_dialogue": 131
     },
     {
       "city_id": 44,
       "city_name": "觀塘",
+      "position": 210,
+      "title": "暴徒",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 1,
@@ -331,13 +334,13 @@
       "total": 107,
       "before_attack": 88,
       "after_attack": 19,
-      "with_dialogue": 96,
-      "position": 210,
-      "title": "暴徒"
+      "with_dialogue": 96
     },
     {
       "city_id": 43,
       "city_name": "黃大仙",
+      "position": 220,
+      "title": "知人口面不知心",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 2,
@@ -345,13 +348,13 @@
       "total": 176,
       "before_attack": 101,
       "after_attack": 75,
-      "with_dialogue": 144,
-      "position": 220,
-      "title": "知人口面不知心"
+      "with_dialogue": 144
     },
     {
       "city_id": 42,
       "city_name": "深水埗",
+      "position": 230,
+      "title": "腸粉",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 3,
@@ -359,13 +362,13 @@
       "total": 172,
       "before_attack": 134,
       "after_attack": 38,
-      "with_dialogue": 149,
-      "position": 230,
-      "title": "腸粉"
+      "with_dialogue": 149
     },
     {
       "city_id": 41,
       "city_name": "油尖旺",
+      "position": 240,
+      "title": "大師兄",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 4,
@@ -373,13 +376,13 @@
       "total": 125,
       "before_attack": 78,
       "after_attack": 47,
-      "with_dialogue": 108,
-      "position": 240,
-      "title": "大師兄"
+      "with_dialogue": 108
     },
     {
       "city_id": 40,
-      "city_name": "香港乞丐特區",
+      "city_name": "九龍城",
+      "position": 250,
+      "title": "城寨",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 5,
@@ -387,13 +390,13 @@
       "total": 164,
       "before_attack": 127,
       "after_attack": 37,
-      "with_dialogue": 152,
-      "position": 250,
-      "title": "城寨"
+      "with_dialogue": 152
     },
     {
       "city_id": 45,
       "city_name": "西貢",
+      "position": 260,
+      "title": "陽謀",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 6,
@@ -401,13 +404,13 @@
       "total": 148,
       "before_attack": 105,
       "after_attack": 43,
-      "with_dialogue": 137,
-      "position": 260,
-      "title": "陽謀"
+      "with_dialogue": 137
     },
     {
       "city_id": 46,
       "city_name": "沙田",
+      "position": 270,
+      "title": "香港人",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 7,
@@ -415,13 +418,13 @@
       "total": 193,
       "before_attack": 154,
       "after_attack": 39,
-      "with_dialogue": 169,
-      "position": 270,
-      "title": "香港人"
+      "with_dialogue": 169
     },
     {
       "city_id": 48,
       "city_name": "大埔",
+      "position": 280,
+      "title": "同志與女皇",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 8,
@@ -429,13 +432,13 @@
       "total": 229,
       "before_attack": 182,
       "after_attack": 47,
-      "with_dialogue": 208,
-      "position": 280,
-      "title": "同志與女皇"
+      "with_dialogue": 208
     },
     {
       "city_id": 49,
       "city_name": "元朗",
+      "position": 290,
+      "title": "幫我撐10秒",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 9,
@@ -443,13 +446,13 @@
       "total": 157,
       "before_attack": 122,
       "after_attack": 35,
-      "with_dialogue": 137,
-      "position": 290,
-      "title": "幫我撐10秒"
+      "with_dialogue": 137
     },
     {
       "city_id": 50,
       "city_name": "屯門",
+      "position": 295,
+      "title": "良田村墓園",
       "chapter_name": "探險",
       "chapter_number": "",
       "chapter_serial": 3,
@@ -457,13 +460,13 @@
       "total": 33,
       "before_attack": 32,
       "after_attack": 1,
-      "with_dialogue": 28,
-      "position": 295,
-      "title": "良田村墓園"
+      "with_dialogue": 28
     },
     {
       "city_id": 51,
       "city_name": "荃灣",
+      "position": 300,
+      "title": "下午茶",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 10,
@@ -471,13 +474,13 @@
       "total": 205,
       "before_attack": 111,
       "after_attack": 94,
-      "with_dialogue": 189,
-      "position": 300,
-      "title": "下午茶"
+      "with_dialogue": 189
     },
     {
       "city_id": 52,
       "city_name": "葵青",
+      "position": 310,
+      "title": "寨主",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 11,
@@ -485,13 +488,13 @@
       "total": 176,
       "before_attack": 108,
       "after_attack": 68,
-      "with_dialogue": 155,
-      "position": 310,
-      "title": "寨主"
+      "with_dialogue": 155
     },
     {
       "city_id": 37,
       "city_name": "維多利亞城",
+      "position": 320,
+      "title": "皇后之棋",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 12,
@@ -499,13 +502,13 @@
       "total": 104,
       "before_attack": 68,
       "after_attack": 36,
-      "with_dialogue": 94,
-      "position": 320,
-      "title": "皇后之棋"
+      "with_dialogue": 94
     },
     {
       "city_id": 38,
-      "city_name": "士多兵團墳場",
+      "city_name": "柴灣",
+      "position": 330,
+      "title": "花田",
       "chapter_name": "香港篇",
       "chapter_number": "II",
       "chapter_serial": 13,
@@ -513,13 +516,13 @@
       "total": 283,
       "before_attack": 139,
       "after_attack": 144,
-      "with_dialogue": 250,
-      "position": 330,
-      "title": "花田"
+      "with_dialogue": 250
     },
     {
       "city_id": 39,
-      "city_name": "李世民監獄特區",
+      "city_name": "赤柱",
+      "position": 335,
+      "title": "赤柱監獄",
       "chapter_name": "探險",
       "chapter_number": "",
       "chapter_serial": 4,
@@ -527,13 +530,13 @@
       "total": 33,
       "before_attack": 30,
       "after_attack": 3,
-      "with_dialogue": 27,
-      "position": 335,
-      "title": "赤柱監獄"
+      "with_dialogue": 27
     },
     {
       "city_id": 54,
       "city_name": "赤鱲角",
+      "position": 336,
+      "title": "門戶",
       "chapter_name": "探險",
       "chapter_number": "",
       "chapter_serial": 5,
@@ -541,13 +544,13 @@
       "total": 32,
       "before_attack": 31,
       "after_attack": 1,
-      "with_dialogue": 27,
-      "position": 336,
-      "title": "門戶"
+      "with_dialogue": 27
     },
     {
       "city_id": 55,
-      "city_name": "澳門首家善意賭場",
+      "city_name": "澳門",
+      "position": 340,
+      "title": "葡撻",
       "chapter_name": "澳門特別篇",
       "chapter_number": "",
       "chapter_serial": 1,
@@ -555,13 +558,13 @@
       "total": 238,
       "before_attack": 158,
       "after_attack": 80,
-      "with_dialogue": 221,
-      "position": 340,
-      "title": "葡撻"
+      "with_dialogue": 221
     },
     {
       "city_id": 23,
       "city_name": "胡志明市",
+      "position": 350,
+      "title": "白長襖",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 1,
@@ -569,13 +572,13 @@
       "total": 149,
       "before_attack": 81,
       "after_attack": 68,
-      "with_dialogue": 133,
-      "position": 350,
-      "title": "白長襖"
+      "with_dialogue": 133
     },
     {
       "city_id": 22,
       "city_name": "河內",
+      "position": 360,
+      "title": "業",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 2,
@@ -583,13 +586,13 @@
       "total": 144,
       "before_attack": 83,
       "after_attack": 61,
-      "with_dialogue": 130,
-      "position": 360,
-      "title": "業"
+      "with_dialogue": 130
     },
     {
       "city_id": 29,
       "city_name": "孟賽",
+      "position": 370,
+      "title": "過去",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 3,
@@ -597,13 +600,13 @@
       "total": 136,
       "before_attack": 56,
       "after_attack": 80,
-      "with_dialogue": 123,
-      "position": 370,
-      "title": "過去"
+      "with_dialogue": 123
     },
     {
       "city_id": 28,
       "city_name": "美斯樂",
+      "position": 380,
+      "title": "紅與白",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 4,
@@ -611,13 +614,13 @@
       "total": 269,
       "before_attack": 168,
       "after_attack": 101,
-      "with_dialogue": 260,
-      "position": 380,
-      "title": "紅與白"
+      "with_dialogue": 260
     },
     {
       "city_id": 35,
       "city_name": "賀猛",
+      "position": 390,
+      "title": "詭異的笑",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 5,
@@ -625,13 +628,13 @@
       "total": 255,
       "before_attack": 92,
       "after_attack": 163,
-      "with_dialogue": 242,
-      "position": 390,
-      "title": "詭異的笑"
+      "with_dialogue": 242
     },
     {
       "city_id": 30,
       "city_name": "邦康",
+      "position": 400,
+      "title": "花椒",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 6,
@@ -639,13 +642,13 @@
       "total": 273,
       "before_attack": 169,
       "after_attack": 104,
-      "with_dialogue": 249,
-      "position": 400,
-      "title": "花椒"
+      "with_dialogue": 249
     },
     {
       "city_id": 306,
       "city_name": "西雙版納",
+      "position": 410,
+      "title": "說故事",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 7,
@@ -653,13 +656,13 @@
       "total": 176,
       "before_attack": 79,
       "after_attack": 97,
-      "with_dialogue": 165,
-      "position": 410,
-      "title": "說故事"
+      "with_dialogue": 165
     },
     {
       "city_id": 305,
       "city_name": "德宏",
+      "position": 420,
+      "title": "藍衣服",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 8,
@@ -667,13 +670,13 @@
       "total": 248,
       "before_attack": 200,
       "after_attack": 48,
-      "with_dialogue": 231,
-      "position": 420,
-      "title": "藍衣服"
+      "with_dialogue": 231
     },
     {
       "city_id": 31,
       "city_name": "老街",
+      "position": 430,
+      "title": "護照",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 9,
@@ -681,13 +684,13 @@
       "total": 191,
       "before_attack": 92,
       "after_attack": 99,
-      "with_dialogue": 182,
-      "position": 430,
-      "title": "護照"
+      "with_dialogue": 182
     },
     {
       "city_id": 32,
       "city_name": "密支那",
+      "position": 440,
+      "title": "相片",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 10,
@@ -695,13 +698,13 @@
       "total": 244,
       "before_attack": 128,
       "after_attack": 116,
-      "with_dialogue": 230,
-      "position": 440,
-      "title": "相片"
+      "with_dialogue": 230
     },
     {
       "city_id": 33,
       "city_name": "達杭丹",
+      "position": 450,
+      "title": "理性",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 11,
@@ -709,13 +712,13 @@
       "total": 321,
       "before_attack": 255,
       "after_attack": 66,
-      "with_dialogue": 307,
-      "position": 450,
-      "title": "理性"
+      "with_dialogue": 307
     },
     {
       "city_id": 36,
       "city_name": "仰光",
+      "position": 460,
+      "title": "十年",
       "chapter_name": "東南亞篇",
       "chapter_number": "III",
       "chapter_serial": 12,
@@ -723,10 +726,63 @@
       "total": 310,
       "before_attack": 263,
       "after_attack": 47,
-      "with_dialogue": 289,
-      "position": 460,
-      "title": "十年"
+      "with_dialogue": 289
+    },
+    {
+      "city_id": 27,
+      "city_name": "曼谷",
+      "position": 470,
+      "title": "結束",
+      "chapter_name": "東南亞篇",
+      "chapter_number": "III",
+      "chapter_serial": 13,
+      "file": "main_story/city_27.json",
+      "total": 298,
+      "before_attack": 148,
+      "after_attack": 150,
+      "with_dialogue": 283
+    },
+    {
+      "city_id": 26,
+      "city_name": "吉隆坡",
+      "position": 480,
+      "title": "集中營",
+      "chapter_name": "東南亞篇",
+      "chapter_number": "III",
+      "chapter_serial": 14,
+      "file": "main_story/city_26.json",
+      "total": 307,
+      "before_attack": 87,
+      "after_attack": 220,
+      "with_dialogue": 286
+    },
+    {
+      "city_id": 25,
+      "city_name": "新加坡",
+      "position": 490,
+      "title": "第四個名字",
+      "chapter_name": "東南亞篇",
+      "chapter_number": "III",
+      "chapter_serial": 15,
+      "file": "main_story/city_25.json",
+      "total": 305,
+      "before_attack": 52,
+      "after_attack": 253,
+      "with_dialogue": 281
+    },
+    {
+      "city_id": 24,
+      "city_name": "雅加達",
+      "position": 500,
+      "title": "你在哪裡",
+      "chapter_name": "東南亞篇",
+      "chapter_number": "III",
+      "chapter_serial": 16,
+      "file": "main_story/city_24.json",
+      "total": 308,
+      "before_attack": 120,
+      "after_attack": 188,
+      "with_dialogue": 278
     }
-  ],
-  "city_order_from": "data/non_red_army"
+  ]
 }

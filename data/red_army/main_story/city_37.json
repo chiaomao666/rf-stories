@@ -1,12 +1,13 @@
 {
   "city_id": 37,
   "city_name": "維多利亞城",
+  "title": "皇后之棋",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 12
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 104,
     "before_attack": 68,
@@ -4912,8 +4913,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "皇后之棋"
+  ]
 }

@@ -1,12 +1,13 @@
 {
   "city_id": 37,
   "city_name": "維多利亞城",
+  "title": "皇后大道東",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 12
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 117,
     "before_attack": 65,
@@ -5527,8 +5528,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "皇后大道東"
+  ]
 }

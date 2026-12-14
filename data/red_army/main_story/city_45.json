@@ -1,12 +1,13 @@
 {
   "city_id": 45,
   "city_name": "西貢",
+  "title": "陽謀",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 6
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 148,
     "before_attack": 105,
@@ -6977,8 +6978,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "陽謀"
+  ]
 }

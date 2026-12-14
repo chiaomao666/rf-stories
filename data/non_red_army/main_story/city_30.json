@@ -1,12 +1,13 @@
 {
   "city_id": 30,
   "city_name": "邦康",
+  "title": "邊界",
   "chapter": {
     "name": "東南亞篇",
     "number": "III",
     "serial": 6
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 273,
     "before_attack": 247,
@@ -12866,8 +12867,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "邊界"
+  ]
 }

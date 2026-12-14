@@ -1,12 +1,13 @@
 {
   "city_id": 52,
   "city_name": "葵青",
+  "title": "寨主",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 11
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 176,
     "before_attack": 108,
@@ -8300,8 +8301,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "寨主"
+  ]
 }

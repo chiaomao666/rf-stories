@@ -1,12 +1,13 @@
 {
   "city_id": 10,
   "city_name": "雲林",
+  "title": "東風",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 10
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 162,
     "before_attack": 118,
@@ -7643,8 +7644,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "東風"
+  ]
 }

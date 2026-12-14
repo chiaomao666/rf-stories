@@ -1,12 +1,13 @@
 {
   "city_id": 22,
   "city_name": "河內",
+  "title": "咖啡館",
   "chapter": {
     "name": "東南亞篇",
     "number": "III",
     "serial": 2
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 114,
     "before_attack": 78,
@@ -5383,8 +5384,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "咖啡館"
+  ]
 }

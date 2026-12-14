@@ -1,12 +1,13 @@
 {
   "city_id": 15,
   "city_name": "宜蘭",
+  "title": "上兵伐謀",
   "chapter": {
     "name": "臺灣篇",
     "number": "I",
     "serial": 15
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 110,
     "before_attack": 96,
@@ -14,7 +15,7 @@
     "with_dialogue": 92
   },
   "preloads": [
-    "/images/slide/background/T0015a.png",
+    "/images/slide/background/T0015c.png",
     "/images/slide/background/BG0100.png",
     "/images/slide/background/T0018a.png",
     "/images/slide/background/T0044a.png",
@@ -25,7 +26,7 @@
   ],
   "slides": [
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -72,7 +73,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -119,7 +120,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "咱們搞臺灣工作的老幹部都知道，臺灣島內有主和派，也有主戰派。",
       "dialogue_color": false,
@@ -166,7 +167,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "但許多同志卻分不清楚：這臺灣島上的主戰派，也分成了兩種思路。",
       "dialogue_color": false,
@@ -213,7 +214,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "其中一種主戰派，是打算在我軍出動的時候，和我軍進行海空總決戰。",
       "dialogue_color": false,
@@ -260,7 +261,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "接著再打一場「諾曼第大登陸」式的反登陸作戰。",
       "dialogue_color": false,
@@ -1811,7 +1812,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": null,
       "dialogue_color": false,
@@ -1858,7 +1859,7 @@
       "speaker": null
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "蘇澳畢竟是臺軍的軍港，強攻港口向來不易。",
       "dialogue_color": false,
@@ -1905,7 +1906,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "如果能智取，肯定比力取來得好。",
       "dialogue_color": false,
@@ -1952,7 +1953,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "要智取，最好是現在就智取。",
       "dialogue_color": false,
@@ -1999,7 +2000,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "知道「縈帶全城」的故事吧。",
       "dialogue_color": false,
@@ -2046,7 +2047,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "墨子拿腰帶和木片，和擅長造工程器具的魯班來了場模擬攻城戰。",
       "dialogue_color": false,
@@ -2093,7 +2094,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "魯班敗了，想進攻宋國的楚王也喪失了鬥志。",
       "dialogue_color": false,
@@ -2140,7 +2141,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "如果這場兵棋推演，敗的不是魯班，而是墨子？",
       "dialogue_color": false,
@@ -2187,7 +2188,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯那麼喪失鬥志的，就會是防守者，而不是進攻者。",
       "dialogue_color": false,
@@ -2234,7 +2235,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -2281,7 +2282,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "必須證明給臺灣的投機分子看：我們隨時能掐斷蘇澳這條補給線。",
       "dialogue_color": false,
@@ -2328,7 +2329,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "讓臺灣的漢奸統治集團知道，就算是持久戰，他們也毫無希望可言。",
       "dialogue_color": false,
@@ -2375,7 +2376,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "為了配合我軍目前在海峽的行動，並且緩解臺方對我軍隱蔽戰線的壓迫。",
       "dialogue_color": false,
@@ -2422,7 +2423,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "渤雍這位小師弟，已經讓人在蘇澳軍港外頭策動群眾展開反戰遊行。",
       "dialogue_color": false,
@@ -2469,7 +2470,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "渤上校⋯⋯居然連宜蘭都在他的掌握中。",
       "dialogue_color": false,
@@ -2516,7 +2517,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這場抗爭會持續個幾天幾夜，把蘇澳軍港的出入口都給堵上。",
       "dialogue_color": false,
@@ -2563,7 +2564,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "光是這樣還不夠。我要你們牽制住蘇澳的警力，讓他們無法趕過來解圍。",
       "dialogue_color": false,
@@ -2610,7 +2611,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "這一遭，我們要讓臺灣方面知道嚴重性，迫使他們回到談判桌。",
       "dialogue_color": false,
@@ -2657,7 +2658,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "牽制臺灣警察⋯⋯我們的人可能會和臺灣當局起衝突，這樣⋯⋯",
       "dialogue_color": false,
@@ -2704,7 +2705,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "<b9>你們早就和臺灣當局起過衝突了。</b9>",
       "dialogue_color": false,
@@ -2751,7 +2752,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯！",
       "dialogue_color": false,
@@ -2798,7 +2799,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "兔崽子，你真以為我不知道你們在高雄85大樓裡幹了些什麼好事？",
       "dialogue_color": false,
@@ -2845,7 +2846,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "給你們善後的，不是別人，正是我<b9>上甘嶺</b9>。",
       "dialogue_color": false,
@@ -2892,7 +2893,7 @@
       "speaker": "？？？"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -2939,7 +2940,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "你打得漂亮，我看得心裡痛快，才決定饒了你。",
       "dialogue_color": false,
@@ -2986,7 +2987,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "既然你的人這麼能打，咱們偶爾主動出擊又何妨？",
       "dialogue_color": false,
@@ -3033,7 +3034,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯我沒臉面對上甘嶺同志，願意接受任何處分。",
       "dialogue_color": false,
@@ -3080,7 +3081,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "咳咳⋯⋯",
       "dialogue_color": false,
@@ -3127,7 +3128,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "以上，就是本次的「江陰要塞行動」，明白了沒有？",
       "dialogue_color": false,
@@ -3174,7 +3175,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯",
       "dialogue_color": false,
@@ -3221,7 +3222,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯都明白了。",
       "dialogue_color": false,
@@ -3268,7 +3269,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "主角會用勝利來報答領導的寬大處置。",
       "dialogue_color": false,
@@ -3315,7 +3316,7 @@
       "speaker": "主角"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "哼⋯⋯主角，你真是錯得離譜。",
       "dialogue_color": false,
@@ -3362,7 +3363,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "你們要報答的不是我，是國家。",
       "dialogue_color": false,
@@ -3409,7 +3410,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "珍惜機會，證明自己的價值。",
       "dialogue_color": false,
@@ -3456,7 +3457,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "⋯⋯差點給忘了，代我向<b9>趙彤妹妹</b9>問聲好。",
       "dialogue_color": false,
@@ -3503,7 +3504,7 @@
       "speaker": "上甘嶺"
     },
     {
-      "background": "/images/slide/background/T0015a.png",
+      "background": "/images/slide/background/T0015c.png",
       "before_attack": true,
       "dialogue": "樹維你也辛苦了。之後要是有機會來大陸，給我帶盒臺灣鳳梨酥回來。",
       "dialogue_color": false,
@@ -5194,8 +5195,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "上兵伐謀"
+  ]
 }

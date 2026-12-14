@@ -1,12 +1,13 @@
 {
   "city_id": 44,
   "city_name": "觀塘",
+  "title": "反恐條例",
   "chapter": {
     "name": "香港篇",
     "number": "II",
     "serial": 1
   },
-  "city_status": "locked",
+  "city_status": "attackable",
   "counts": {
     "total": 95,
     "before_attack": 52,
@@ -4491,8 +4492,5 @@
       "sound_effect": "",
       "speaker": null
     }
-  ],
-  "anonymized": true,
-  "anonymized_placeholder": "主角",
-  "title": "反恐條例"
+  ]
 }
